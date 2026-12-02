@@ -1,0 +1,17 @@
+dataset,dtype,shape_zyx,mode,setting,bytes,max_abs_error,baseline_mb_s,optimized_mb_s,speedup
+miranda/density/holdout,float64,24x80x96,accuracy,8.33089153218225e-15,265928,1.77635684e-15,557.68,737.46,1.3224
+miranda/density/holdout,float64,24x80x96,rate,8,184320,1.14241949e-13,582.23,756.86,1.2999
+miranda/density/holdout,float64,24x80x96,precision,16,15840,4.59987604e-12,1376.27,1595.91,1.1596
+miranda/density/holdout,float64,24x80x96,reversible,,441696,0,575.76,761.41,1.3224
+nyx/baryon_density/holdout,float32,32x80x96,accuracy,0.004454496785998344,198840,0.00107526779,435.56,656.80,1.5079
+nyx/baryon_density/holdout,float32,32x80x96,rate,8,245760,0.00549244881,422.93,640.83,1.5152
+nyx/baryon_density/holdout,float32,32x80x96,precision,16,216736,0.0060544014,430.50,650.36,1.5107
+nyx/baryon_density/holdout,float32,32x80x96,reversible,,724848,0,451.77,724.44,1.6036
+scale-letkf/T/holdout,float32,32x80x96,accuracy,0.061243484497070316,151704,0.00759887695,436.92,663.43,1.5184
+scale-letkf/T/holdout,float32,32x80x96,rate,8,245760,0.00573730469,393.57,614.38,1.5611
+scale-letkf/T/holdout,float32,32x80x96,precision,16,42736,0.215759277,659.67,929.51,1.4091
+scale-letkf/T/holdout,float32,32x80x96,reversible,,425432,0,423.25,663.75,1.5682
+hurricane-isabel/P/holdout,float32,48x80x96,accuracy,0.5695971984863282,282720,0.131195068,486.73,734.71,1.5095
+hurricane-isabel/P/holdout,float32,48x80x96,rate,8,368640,2.22851562,457.42,693.72,1.5166
+hurricane-isabel/P/holdout,float32,48x80x96,precision,16,228536,0.742462158,515.33,766.09,1.4866
+hurricane-isabel/P/holdout,float32,48x80x96,reversible,,903592,0,426.78,664.54,1.5571

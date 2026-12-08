@@ -1,0 +1,1 @@
+PASS 10000 block parity cases, bitwise payload AND every decoded float (including padded cells); unsupported fixed-rate rejected

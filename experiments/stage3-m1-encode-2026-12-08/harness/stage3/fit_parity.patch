@@ -1,0 +1,30 @@
+--- stage3/encode_bench.cpp
++++ stage3/encode_fit_parity.cpp
+@@ -214,19 +214,14 @@
+             if(std::memcmp(dec.data(),ref.data(),n*4))throw std::runtime_error("decoder mismatch");
+         }
+     };
+-    for(int m:{0,1,2,3,4,5,6}){auto r=run(m);validate(m,r);}
+-    std::filesystem::create_directories(dir);
+-    std::array<const char*,7> names={"raw_zfp","separate","fused_verify","fast_fit","direct_recon","direct_stats","direct_fast_orig"};
+-    std::ofstream o(dir+"/"+label+"_encode_timings.csv");
+-    o<<"label,round,order,mode,n,rel_eb,abs_eb,inner_effective,packet_bytes,tries,stats_s,compress_s,decode_fit_s,fit_s,verify_s,pack_s,encode_s,decode_s,total_s,cr,max_abs_error,violations,sum_drift,squares_drift,same_reference,payload_equal\n"<<std::setprecision(12);
+-    std::mt19937 rng(20261208);
+-    for(int round=0;round<reps;round++){
+-        std::array<int,7> order{0,1,2,3,4,5,6};std::shuffle(order.begin(),order.end(),rng);
+-        for(int j=0;j<7;j++){
+-            int m=order[j];auto r=run(m);validate(m,r);const auto& t=r.t;
+-            o<<label<<","<<round<<","<<j<<","<<names[m]<<","<<n<<","<<rel<<","<<r.eps<<","<<r.acc<<","<<r.bytes<<","<<r.tries<<","<<t.stats<<","<<t.compress<<","<<t.decode_fit<<","<<t.fit<<","<<t.verify<<","<<t.pack<<","<<t.encode<<","<<t.decode<<","<<(t.encode+t.decode)<<","<<(double)(4*n)/r.bytes<<","<<r.err.maxabs<<","<<r.err.violations<<","<<r.err.mass<<","<<r.err.energy<<","<<r.same_ref<<","<<r.payload_equal<<"\n";o.flush();
+-        }
+-        std::cerr<<label<<" round "<<round+1<<"/"<<reps<<" passed\n";
++    Vec fast_fit_output;
++    for (int mode : {1, 3, 4}) {
++        auto result = run(mode);
++        validate(mode, result);
++        if (mode == 3) fast_fit_output = dec;
++        if (mode == 4 && std::memcmp(dec.data(), fast_fit_output.data(), n * 4))
++            throw std::runtime_error("direct_recon differs from fast_fit");
+     }
++    std::cout << label << " direct_recon vs fast_fit: PASS FP32 bit parity, N=" << n << '\n';
+     return 0;
+ }catch(const std::exception& e){std::cerr<<e.what()<<"\n";return 2;}

@@ -1,0 +1,81 @@
+Stage 3 编码消融，Apple M1 与历史 x86 对照
+2026-12-08（北京时间）
+
+实验设计
+
+同一 ZFP 上游版本 f40868a6a1c190c802e7d8b5987064f044bf7812、Stage 3
+基准和 SDRBench Hurricane Isabel 第 48 时次温度与气压场。两个输入各
+25,000,000 个 FP32 元素，SHA-256 与历史记录逐项相同。真实用例为
+TC/P × 相对误差界 1e-3/1e-4，每工况五轮。合成尾块 67×65×33 和压力
+用例 17×19×21 各三轮。所有轮次都交错测量七种编码模式。原始表保留
+模式顺序、各阶段耗时、往返耗时、压缩率和每次正确性验证结果。
+
+M1 为原生 Mach-O ARM64，macOS 15.8.1，Apple Clang 17，使用
+-mcpu=apple-m1 -O3 -ffp-contract=off，无 CPU 绑核。历史 x86 为 Intel Xeon
+Platinum 8573C、Linux、GCC 14.2、-march=native -O3 -ffp-contract=off，
+绑核 CPU 2。两端均为单线程。编码计时包含统计、压缩、拟合、验证和封包，
+磁盘读取、初始工作数组分配和独立正确性复核在计时之外。比较以同机的
+消融加速为主，绝对耗时随硬件、编译器与系统环境共同变化。
+
+实测结果
+
+以同一平台 fast_fit 的中位编码时间为分子，再对四个真实工况取几何平均。
+raw_zfp 是不施加守恒条件的压缩成本参考。
+
+模式                M1 相对 fast_fit     x86 相对 fast_fit
+raw_zfp             1.884×               1.730×
+separate            0.927×               0.949×
+fused_verify        0.906×               0.961×
+fast_fit            1.000×               1.000×
+direct_recon        1.323×               1.243×
+direct_stats        1.325×               1.287×
+direct_fast_orig    1.229×               1.276×
+
+direct_stats 各工况中位编码耗时（秒）及相对 fast_fit 加速
+
+工况         M1 秒     x86 秒    M1 加速    x86 加速
+TC 1e-3      0.34955   0.71129   1.308×     1.236×
+TC 1e-4      0.39318   0.77233   1.399×     1.368×
+P  1e-3      0.38000   0.61387   1.262×     1.248×
+P  1e-4      0.36108   0.68780   1.335×     1.298×
+
+两端的主要收益都来自直接重建以省掉重新解码。M1 上在 direct_recon 之上
+再启用 direct_stats 的额外加速为 1.002×，历史 x86 为 1.035×。加入
+direct_fast_orig 后，M1 的编码耗时比 direct_stats 高约 7.8%。M1 上
+direct_stats 相对 fast_fit 的完整往返加速为 1.235×，历史 x86 为 1.206×。
+各组比值由五次交错计时的中位数计算。
+
+正确性
+
+逐行复核 M1 与历史 x86 各 182 条记录。全部模式逐点误差零超界，全部守恒
+模式的归一化和漂移及平方和漂移低于 1e-7。M1 四个真实工况上的最坏值
+分别为 4.980e-9 与 1.237e-8。三个直接重建模式在全部 78 条 M1 记录
+与相同有效误差界的 stock ZFP 逐字节匹配，重建的校正前 FP32 也逐位相同。
+另有 10,000 个块级对照全部通过，覆盖填充位置及固定码率拒绝路径。
+
+在历史 x86 的四个真实工况中，direct_recon 的校正后 FP32 与 separate
+逐位相同。M1 上，fast_fit 和 direct_recon 与 separate 的校正后 FP32
+在四个真实工况均有差异。补跑的独立诊断显示，M1 的 direct_recon 和
+fast_fit 在四个真实工况和两个合成用例都逐位相同。要求与 separate 逐位
+一致时，本轮 M1 已验证的融合选择是 fused_verify。
+
+运行记录与复现
+
+首次启动时 macOS 自带 Bash 在 nounset 下无法展开空 runner 数组，正式
+计时尚未开始。修正仅落在隔离的执行脚本副本，并改用 system_profiler
+记录芯片。两份启动日志和脚本差异均留档。历史 1,132 个文件的 SHA-256
+均一致。GitHub 包保留逐次计时的原始字节，日志副本省略本机路径和主机名。
+
+本地运行目录的原始计时在 encode_m1/，日志在 logs/，逐模式及逐工况对比
+在 analysis/。GitHub 包使用 m1_raw/、x86_raw/、analysis/、logs/ 和
+harness/，包含历史实测表的副本。上游快照或数据可按下列命令准备。
+
+  git clone https://github.com/LLNL/zfp.git harness/upstream
+  git -C harness/upstream checkout "$(cat harness/UPSTREAM_COMMIT)"
+  cp -R upstream-overlay/src/. harness/upstream/src/
+  bash harness/stage3/fetch_data.sh "$PWD/data"
+  bash run_m1_encode.sh "$PWD/data" "$PWD/m1_new"
+  python3 -B compare_encode.py --m1 m1_new --x86 x86_raw --out analysis_new
+
+逐位拟合诊断使用 harness/stage3/fit_parity.patch，从原基准生成仅执行
+separate、fast_fit 及 direct_recon 的诊断程序。该诊断未计入性能统计。

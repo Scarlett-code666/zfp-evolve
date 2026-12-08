@@ -1,0 +1,3 @@
+PASS: 364 raw timing records on two platforms.
+PASS: all seven modes, four real and two synthetic cases per platform.
+PASS: input checksums, finite timings, pointwise bounds, conservation and direct payload flags.

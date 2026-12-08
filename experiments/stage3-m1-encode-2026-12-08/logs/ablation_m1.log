@@ -1,0 +1,84 @@
+      Chip: Apple M1
+ProductName:		macOS
+ProductVersion:		15.8.1
+BuildVersion:		24H32
+2026-12-08T21:23:14+0800
+Now drawing from 'AC Power'
+Compiler flags: -mcpu=apple-m1 -O3 -ffp-contract=off
++ set -euo pipefail
+++ dirname stage3/run_encode.sh
++ cd stage3/..
++ data=<verified-data>
++ out=<run>/encode_m1
++ reps=5
++ test '!' -e <run>/encode_m1
++ mkdir -p <run>/encode_m1
++ python3 stage2/check_data.py <verified-data>
++ bash build.sh
++ bash stage3/build_encode.sh
++ runner=(/usr/bin/env)
++ command -v taskset
++ uname -a
++ clang --version
++ cat UPSTREAM_COMMIT
+++ uname -s
++ [[ Darwin == Linux ]]
++ system_profiler SPHardwareDataType
++ awk '/Chip:/ { print }'
++ /usr/bin/env ./build/encode_stage3 synthetic 67 65 33 0.001 3 tail <run>/encode_m1
+tail round 1/3 passed
+tail round 2/3 passed
+tail round 3/3 passed
++ /usr/bin/env ./build/encode_stage3 stress 17 19 21 0.0001 3 stress <run>/encode_m1
+stress round 1/3 passed
+stress round 2/3 passed
+stress round 3/3 passed
++ for d in TC P
++ for eb in 0.001 0.0001
++ /usr/bin/env ./build/encode_stage3 <verified-data>/TCf48.bin.f32 500 500 100 0.001 5 TC_0.001 <run>/encode_m1
+TC_0.001 round 1/5 passed
+TC_0.001 round 2/5 passed
+TC_0.001 round 3/5 passed
+TC_0.001 round 4/5 passed
+TC_0.001 round 5/5 passed
++ for eb in 0.001 0.0001
++ /usr/bin/env ./build/encode_stage3 <verified-data>/TCf48.bin.f32 500 500 100 0.0001 5 TC_0.0001 <run>/encode_m1
+TC_0.0001 round 1/5 passed
+TC_0.0001 round 2/5 passed
+TC_0.0001 round 3/5 passed
+TC_0.0001 round 4/5 passed
+TC_0.0001 round 5/5 passed
++ for d in TC P
++ for eb in 0.001 0.0001
++ /usr/bin/env ./build/encode_stage3 <verified-data>/Pf48.bin.f32 500 500 100 0.001 5 P_0.001 <run>/encode_m1
+P_0.001 round 1/5 passed
+P_0.001 round 2/5 passed
+P_0.001 round 3/5 passed
+P_0.001 round 4/5 passed
+P_0.001 round 5/5 passed
++ for eb in 0.001 0.0001
++ /usr/bin/env ./build/encode_stage3 <verified-data>/Pf48.bin.f32 500 500 100 0.0001 5 P_0.0001 <run>/encode_m1
+P_0.0001 round 1/5 passed
+P_0.0001 round 2/5 passed
+P_0.0001 round 3/5 passed
+P_0.0001 round 4/5 passed
+P_0.0001 round 5/5 passed
++ python3 stage3/summarize.py <run>/encode_m1
+direct_fast_orig cases 4 vs separate 1.3261954500711373 vs fast_fit 1.2294607202640973 vs raw cost 1.532380720258652 total vs fast_fit 1.1724825214417771
+direct_recon cases 4 vs separate 1.426856310538334 vs fast_fit 1.3227792232085653 vs raw cost 1.4242753975815692 total vs fast_fit 1.2284346270982935
+direct_stats cases 4 vs separate 1.4294058990972396 vs fast_fit 1.3251428408682706 vs raw cost 1.4217349601448002 total vs fast_fit 1.2348853444579442
+fast_fit cases 4 vs separate 1.078680618431031 vs fast_fit 1.0 vs raw cost 1.8840019040480185 total vs fast_fit 1.0
+fused_verify cases 4 vs separate 0.977203610110554 vs fast_fit 0.905924880278207 vs raw cost 2.0796447311055712 total vs fast_fit 0.9279248439242588
+raw_zfp cases 4 vs separate 2.0322363389837563 vs fast_fit 1.8840019040480185 vs raw cost 1.0 total vs fast_fit 1.5167767886691113
+separate cases 4 vs separate 1.0 vs fast_fit 0.9270584665315726 vs raw cost 2.0322363389837563 total vs fast_fit 0.9278433701853727
+build/encode_stage3: Mach-O 64-bit executable arm64
++ set -euo pipefail
+++ dirname stage3/test_blocks.sh
++ cd stage3/..
++ native=
+++ uname -m
++ [[ arm64 == x86_64 ]]
++ clang++ -std=c++17 -mcpu=apple-m1 -O3 -ffp-contract=off -Iupstream/include stage3/block_parity.cpp upstream/lib/libzfp.a -lm -o build/block_parity
++ ./build/block_parity
+PASS 10000 block parity cases, bitwise payload AND every decoded float (including padded cells); unsupported fixed-rate rejected
+2026-12-08T21:26:08+0800

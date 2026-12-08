@@ -1,0 +1,6 @@
+TC_0.001 direct_recon vs fast_fit: PASS FP32 bit parity, N=25000000
+TC_0.0001 direct_recon vs fast_fit: PASS FP32 bit parity, N=25000000
+P_0.001 direct_recon vs fast_fit: PASS FP32 bit parity, N=25000000
+P_0.0001 direct_recon vs fast_fit: PASS FP32 bit parity, N=25000000
+tail direct_recon vs fast_fit: PASS FP32 bit parity, N=143715
+stress direct_recon vs fast_fit: PASS FP32 bit parity, N=6783

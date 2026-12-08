@@ -1,0 +1,28 @@
+      Chip: Apple M1
+ProductName:		macOS
+ProductVersion:		15.8.1
+BuildVersion:		24H32
+2026-12-08T20:43:05+0800
+Now drawing from 'AC Power'
+Compiler flags: -mcpu=apple-m1 -O3 -ffp-contract=off
++ set -euo pipefail
+++ dirname stage3/run_encode.sh
++ cd stage3/..
++ data=<verified-data>
++ out=<run>/encode
++ reps=5
++ test '!' -e <run>/encode
++ mkdir -p <run>/encode
++ python3 stage2/check_data.py <verified-data>
++ bash build.sh
++ bash stage3/build_encode.sh
++ runner=()
++ command -v taskset
++ uname -a
++ clang --version
++ cat UPSTREAM_COMMIT
+++ uname -s
++ [[ Darwin == Linux ]]
++ system_profiler SPHardwareDataType
++ awk '/Chip:/ { print }'
+stage3/run_encode.sh: line 13: runner[@]: unbound variable

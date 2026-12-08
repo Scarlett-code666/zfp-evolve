@@ -1,0 +1,105 @@
+[
+  {
+    "seed": 22,
+    "round1": [
+      "neon",
+      "local",
+      "rows"
+    ],
+    "arms": {
+      "feedback": [
+        "neon",
+        "plane_local",
+        "scalar_unroll2",
+        "rowptr"
+      ],
+      "no_feedback": [
+        "neon",
+        "plane_local",
+        "scalar_unroll2",
+        "rowptr"
+      ]
+    },
+    "round2_scores": {
+      "scalar_unroll2": 1.0366238252204643,
+      "rowptr": 1.0453749752372217,
+      "plane_local": 1.0554726089497117,
+      "separate": 1.0,
+      "phase1_rows": 1.0558441567855725,
+      "neon": 1.0558521553731692
+    },
+    "winners": {
+      "feedback": "neon",
+      "no_feedback": "neon"
+    }
+  },
+  {
+    "seed": 23,
+    "round1": [
+      "neon",
+      "rows",
+      "scalar_unroll2"
+    ],
+    "arms": {
+      "feedback": [
+        "neon",
+        "rowptr",
+        "plane_local",
+        "local"
+      ],
+      "no_feedback": [
+        "neon",
+        "local",
+        "plane_local",
+        "rowptr"
+      ]
+    },
+    "round2_scores": {
+      "plane_local": 1.048801458475906,
+      "local": 1.0487886516917728,
+      "rowptr": 1.0370321366966697,
+      "separate": 1.0,
+      "phase1_rows": 1.0486087455419921,
+      "neon": 1.048537750944436
+    },
+    "winners": {
+      "feedback": "plane_local",
+      "no_feedback": "plane_local"
+    }
+  },
+  {
+    "seed": 24,
+    "round1": [
+      "neon",
+      "local",
+      "rows"
+    ],
+    "arms": {
+      "feedback": [
+        "local",
+        "plane_local",
+        "rowptr",
+        "scalar_unroll2"
+      ],
+      "no_feedback": [
+        "local",
+        "rowptr",
+        "scalar_unroll2",
+        "flat"
+      ]
+    },
+    "round2_scores": {
+      "flat": 1.0483116617272445,
+      "scalar_unroll2": 1.0439861429728876,
+      "local": 1.0485125006139298,
+      "separate": 1.0,
+      "phase1_rows": 1.0501835341331573,
+      "rowptr": 1.0365301055226788,
+      "plane_local": 1.048475122330717
+    },
+    "winners": {
+      "feedback": "local",
+      "no_feedback": "local"
+    }
+  }
+]

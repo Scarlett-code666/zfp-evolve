@@ -1,0 +1,25 @@
+{
+  "provider": "OpenAI Codex CLI",
+  "model": "gpt-6.2-sol",
+  "model_reasoning_effort": "none",
+  "allowlist_order_seeds": [
+    22,
+    23,
+    24
+  ],
+  "budgets_per_arm": [
+    3,
+    3
+  ],
+  "bounds": [
+    "0.001",
+    "0.0001"
+  ],
+  "train": "Isabel TC48",
+  "holdout": "Isabel P48",
+  "train_reps": 5,
+  "holdout_reps": 9,
+  "flags": "-mcpu=apple-m1 -O3 -ffp-contract=off",
+  "design": "Within each trial share round 1; commit a fresh no-feedback proposal before any training measurement; then give measured round-one scores to a different fresh session. Time the union of round-two candidates together and rank each arm's own candidates plus the retained winner. Freeze all winners before shared P48 timing.",
+  "winner_rule": "Maximize geometric mean of median separate/candidate time across TC bounds."
+}

@@ -1,0 +1,19 @@
+[
+  "codex",
+  "exec",
+  "--sandbox",
+  "read-only",
+  "--skip-git-repo-check",
+  "--ephemeral",
+  "--ignore-user-config",
+  "-m",
+  "gpt-6.2-sol",
+  "-c",
+  "model_reasoning_effort=\"low\"",
+  "--json",
+  "-C",
+  "<run>/comparison_low/seed_23/feedback_model/prompt_only",
+  "-o",
+  "<run>/comparison_low/seed_23/feedback_model/model_output.json",
+  "-"
+]

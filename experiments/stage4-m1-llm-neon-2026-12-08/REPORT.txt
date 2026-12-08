@@ -1,0 +1,89 @@
+Stage 4 原生 Apple M1 对照实验与 ARM NEON 验证
+2026-12-08（北京时间）
+
+独立 Codex CLI 反馈对照
+
+三组配对试验共完成九个独立、临时、只读的 Codex CLI 会话。固定使用
+gpt-6.2-sol 和 low 推理档位。每对共用同一次首轮三项候选的计时。无反馈组
+在第一轮计时之前提交三个新增候选，有反馈组在另一全新会话看到第一轮
+训练速度后提交三个新增候选。种子 22、23、24 决定允许列表顺序。
+逐组将两臂的候选并在同一程序中计时，各臂按自身候选加首轮胜者排名。
+温度 TC48 用于训练，每工况五次。全部胜者冻结后，在气压 P48 上统一进行
+配对留出测试，每工况九次。两个相对误差界为 1e-3 和 1e-4。
+
+种子    两组共同胜出内核    对 separate     对 phase1_rows
+22      neon                1.06050×         0.99839×
+23      plane_local         1.06070×         0.99857×
+24      local               1.06171×         0.99953×
+
+表中是两个气压误差界下中位时间比的几何平均。两臂选出同一内核时共用
+相同的留出计时。第 22 组第二轮提案相同，第 23 组候选集合相同且顺序不同。
+第 24 组有反馈臂选入 plane_local，无反馈臂选入 flat，两臂都保留了首轮的
+local 作为最终胜者。这次在单机、单模型、七种变换和三组试验下未观测到
+速度反馈带来的留出收益。此前 README_STAGE4.md 的结果是 x86 会话内试验，
+保存在原目录。
+
+ARM NEON
+
+MacBookAir10,1，Apple M1 8 核，8 GB，macOS 15.8.1，Apple clang 17。
+Mach-O ARM64 本机执行。编译标志为 -mcpu=apple-m1 -O3 -ffp-contract=off。
+NEON 汇编中可见两个 FP64 lane 的独立 fmul 和 fadd，rows 也被编译器
+自动向量化。四个真实工况各九次，在同一程序内随机排列四个解码实现。
+下表的比值为基线中位时间除以 NEON 中位时间。
+
+工况          NEON 中位耗时     对 separate     对 phase1_rows     对 rows
+TC 1e-3       135.998 ms        1.05613×        0.99871×           1.00013×
+TC 1e-4       182.491 ms        1.04159×        0.99998×           1.00022×
+P  1e-3       108.699 ms        1.06879×        0.99917×           1.00047×
+P  1e-4       146.916 ms        1.05185×        0.99880×           1.00060×
+几何平均                        1.05454×        0.99917×           1.00035×
+
+显式 NEON 比解压后单独校正的基线快 5.45%。与既有融合基线 phase1_rows
+相比逐轮比值在每个真实工况均跨过 1，未观察到稳定提速。
+
+正确性、异常与证据
+
+输入为 SDRBench Hurricane Isabel 第 48 时次的 TC 和 P，各 500×500×100
+个 FP32。两份文件均匹配项目预先记录的 SHA-256。主站 DNS 失败后使用同一
+公开数据集的镜像，下载固定修订 212031b7dc82258bc10890ee35fa66b29ab01071。
+TC 来自 100x500x500/TCf48.bin.f32，P 来自同一时次的单场路径 Pf/Pf48.f32。
+数据说明 https://huggingface.co/datasets/sdrbench/hurricane-isabel
+
+748 条原始计时记录全部通过逐位 FP32 验证，包括非 4 整除的合成尾块。
+候选解码器检查 ZFP 消耗字节数，基准检查零逐点超界及质量、能量相对
+漂移不超过 1e-7。四个额外的参考诊断均逐点零超界，最大质量漂移为
+4.980e-9，最大能量漂移为 1.237e-8。10,000 个上游块级测试同时通过压缩
+载荷与解码浮点逐位比对。
+
+首次正式 CLI 调用因服务端拒绝 none 推理档位退出，在 comparison/ 中留档。
+第 23 组首轮在系统休眠时产生一条 64.608 s 计时，随后有反馈请求路由中断。
+保留了原始行和第一次请求日志，复用已提交提案及通过正确性验证的原始数据，
+只重试失败的模型请求。另做事后敏感性检查，剔除受影响的整轮配对计时后，
+该组首轮胜者仍为 neon。报告的主分析使用实际反馈给模型的原始结果。
+
+文件索引
+
+comparison_low/protocol.json                对照协议
+comparison_low/seed_*/                      提示、会话事件、提案和逐次温度计时
+comparison_low/frozen_selections.json       留出计时之前冻结的胜者
+comparison_low/paired_holdout/P_*.csv        逐次气压留出计时
+comparison_low/paired_summary.csv           气压留出结果汇总
+neon_real/{TC,P}_*.csv、neon_tail/tail_*.csv   NEON 逐次原始数据
+neon_summary.csv                            NEON 汇总及逐轮比值范围
+neon_real/actual_neon.s                     完整 ARM64 汇编
+neon_real/reference/                        绝对误差、漂移和独立参考诊断计时
+logs/reference_check.log                   四个数值诊断的门槛复核
+logs/verification.log                       会话、对照与性能数据审计
+logs/block_parity.log                       10,000 个块级逐位校验
+logs/sleep_sensitivity.json                 休眠异常的敏感性检查
+logs/historical_final.sha256check           201 个历史文件的 SHA-256 复核
+
+复跑
+
+在本目录执行，给新一轮选择全新的输出目录。运行对照需要已登录、可用的
+Codex CLI。随附 harness/ 是本轮编译使用的源码副本。
+
+  (cd harness && CC=clang CXX=clang++ EXTRA_FLAGS=-mcpu=apple-m1 bash build.sh)
+  python3 -B run_comparison.py --data data --out comparison_new
+  bash run_neon.sh neon_new
+  python3 -B verify_results.py --comparison comparison_new --neon neon_new --tail neon_tail --summary neon_new_summary.csv

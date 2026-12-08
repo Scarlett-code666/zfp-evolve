@@ -1,0 +1,21 @@
+2026-12-08T10:11:17.855549Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-08T10:11:17.856600Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+2026-12-08T10:11:17.857434Z  WARN codex_rollout::list: state db discrepancy during find_thread_path_by_id_str_in_subdir: falling_back
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--config 'approvals_reviewer="auto_review"'` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+2026-12-08T10:11:19.703747Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-08T10:11:19.706550Z  WARN codex_core::session::startup_prewarm: startup websocket prewarm setup failed: stream disconnected before completion: failed to lookup address information: nodename nor servname provided, or not known
+2026-12-08T10:11:21.301402Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-08T10:11:21.301550Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (1/5 in 184ms)... turn_id=experiment-id-015 retries=1 max_retries=5 sampling_error=stream disconnected before completion: failed to lookup address information: nodename nor servname provided, or not known
+2026-12-08T10:11:21.656484Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-08T10:11:21.656617Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (2/5 in 399ms)... turn_id=experiment-id-015 retries=2 max_retries=5 sampling_error=stream disconnected before completion: failed to lookup address information: nodename nor servname provided, or not known
+2026-12-08T10:11:22.233736Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-08T10:11:22.233862Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (3/5 in 733ms)... turn_id=experiment-id-015 retries=3 max_retries=5 sampling_error=stream disconnected before completion: failed to lookup address information: nodename nor servname provided, or not known
+2026-12-08T10:11:23.185540Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-08T10:11:23.185678Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (4/5 in 1.635s)... turn_id=experiment-id-015 retries=4 max_retries=5 sampling_error=stream disconnected before completion: failed to lookup address information: nodename nor servname provided, or not known
+2026-12-08T10:11:25.012871Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-08T10:11:25.013251Z  WARN codex_core::responses_retry: stream disconnected - retrying sampling request (5/5 in 2.969s)... turn_id=experiment-id-015 retries=5 max_retries=5 sampling_error=stream disconnected before completion: failed to lookup address information: nodename nor servname provided, or not known
+2026-12-08T10:11:28.179331Z ERROR codex_api::endpoint::responses_websocket: failed to connect to Responses WebSocket stage=Unknown
+2026-12-08T10:11:28.179429Z  WARN codex_core::client: falling back to HTTP reason="stream"

@@ -1,0 +1,9 @@
+{
+  "thread_id": "experiment-id-022",
+  "candidates": [
+    "neon",
+    "local",
+    "rows"
+  ],
+  "events": "events.jsonl"
+}

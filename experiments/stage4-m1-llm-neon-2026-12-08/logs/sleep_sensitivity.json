@@ -1,0 +1,77 @@
+{
+  "recorded": {
+    "winner": "neon",
+    "scores": {
+      "rows": 1.0390583478708897,
+      "scalar_unroll2": 1.0355630756302558,
+      "neon": 1.0416655212247923,
+      "separate": 1.0,
+      "phase1_rows": 1.038138407290525
+    }
+  },
+  "post_hoc_excluded_matching_round": [
+    {
+      "file": "TC_0.0001.csv",
+      "label": "TC_0.0001",
+      "round": "1",
+      "order": "0",
+      "variant": "scalar_unroll2",
+      "n": "25000000",
+      "rel_eb": "0.0001",
+      "seconds": "0.187309542",
+      "passed": "1"
+    },
+    {
+      "file": "TC_0.0001.csv",
+      "label": "TC_0.0001",
+      "round": "1",
+      "order": "1",
+      "variant": "rows",
+      "n": "25000000",
+      "rel_eb": "0.0001",
+      "seconds": "0.183701417",
+      "passed": "1"
+    },
+    {
+      "file": "TC_0.0001.csv",
+      "label": "TC_0.0001",
+      "round": "1",
+      "order": "2",
+      "variant": "phase1_rows",
+      "n": "25000000",
+      "rel_eb": "0.0001",
+      "seconds": "0.183550458",
+      "passed": "1"
+    },
+    {
+      "file": "TC_0.0001.csv",
+      "label": "TC_0.0001",
+      "round": "1",
+      "order": "3",
+      "variant": "neon",
+      "n": "25000000",
+      "rel_eb": "0.0001",
+      "seconds": "0.186108041",
+      "passed": "1"
+    },
+    {
+      "file": "TC_0.0001.csv",
+      "label": "TC_0.0001",
+      "round": "1",
+      "order": "4",
+      "variant": "separate",
+      "n": "25000000",
+      "rel_eb": "0.0001",
+      "seconds": "64.608033416",
+      "passed": "1"
+    }
+  ],
+  "sensitivity_scores": {
+    "rows": 1.0330847031913641,
+    "scalar_unroll2": 1.037008434316934,
+    "neon": 1.0381567476449494,
+    "separate": 1.0,
+    "phase1_rows": 1.033376707081791
+  },
+  "sensitivity_winner": "neon"
+}

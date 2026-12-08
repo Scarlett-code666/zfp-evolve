@@ -1,0 +1,12 @@
+2026-12-08T18:09:09+08:00 SHA-256 verified for TCf48.bin.f32: d170a0ce36a3eeb2f86598726d60cb1b5cc84cabdc76e036203eda994b213e31
+2026-12-08T18:09:09+08:00 Codex seed_22/round1_model
+Traceback (most recent call last):
+  File "<run>/run_comparison.py", line 224, in <module>
+    main()
+  File "<run>/run_comparison.py", line 199, in main
+    first = propose(trial / "round1_model", 1, order, None)
+  File "<run>/run_comparison.py", line 88, in propose
+    subprocess.run(cmd, input=prompt, text=True, stdout=events, stderr=stderr, check=True, timeout=120)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['codex', 'exec', '--sandbox', 'read-only', '--skip-git-repo-check', '--ephemeral', '--ignore-user-config', '-m', 'gpt-6.2-sol', '-c', 'model_reasoning_effort="none"', '--json', '-C', '<run>/comparison/seed_22/round1_model/prompt_only', '-o', '<run>/comparison/seed_22/round1_model/model_output.json', '-']' returned non-zero exit status 1.

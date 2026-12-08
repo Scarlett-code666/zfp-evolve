@@ -1,0 +1,24 @@
+<run>/neon_real/bench <run>/data/TCf48.bin.f32 500 500 100 0.001 9 TC_0.001 <run>/neon_real/TC_0.001.csv 
+<run>/neon_real/bench <run>/data/TCf48.bin.f32 500 500 100 0.0001 9 TC_0.0001 <run>/neon_real/TC_0.0001.csv 
+<run>/neon_real/bench <run>/data/Pf48.bin.f32 500 500 100 0.001 9 P_0.001 <run>/neon_real/P_0.001.csv 
+<run>/neon_real/bench <run>/data/Pf48.bin.f32 500 500 100 0.0001 9 P_0.0001 <run>/neon_real/P_0.0001.csv 
+TC_0.001 n=25000000 max_err=0.0177002 / 0.106201 drift=3.28105e-09,8.53162e-09 retries=0 CR=7.18605
+raw_decode 140.629 ms 0.711089 GB/s, speedup 1.03036x
+separate 144.899 ms 0.690136 GB/s, speedup 1x
+fused_generic 144.637 ms 0.691385 GB/s, speedup 1.00181x
+fused_rows 136.275 ms 0.733812 GB/s, speedup 1.06329x
+TC_0.0001 n=25000000 max_err=0.00212193 / 0.0106201 drift=4.97956e-09,1.23655e-08 retries=0 CR=4.42294
+raw_decode 187.6 ms 0.533049 GB/s, speedup 1.02229x
+separate 191.781 ms 0.521427 GB/s, speedup 1x
+fused_generic 191.204 ms 0.523003 GB/s, speedup 1.00302x
+fused_rows 183.185 ms 0.545896 GB/s, speedup 1.04693x
+P_0.001 n=25000000 max_err=1.09644 / 6.63614 drift=1.90546e-10,7.06815e-10 retries=0 CR=9.08133
+raw_decode 112.777 ms 0.886706 GB/s, speedup 1.03274x
+separate 116.469 ms 0.858599 GB/s, speedup 1x
+fused_generic 116.724 ms 0.856725 GB/s, speedup 0.997817x
+fused_rows 109.188 ms 0.915854 GB/s, speedup 1.06668x
+P_0.0001 n=25000000 max_err=0.136383 / 0.663614 drift=2.94458e-09,9.82166e-09 retries=0 CR=5.33333
+raw_decode 151.145 ms 0.661617 GB/s, speedup 1.02831x
+separate 155.423 ms 0.643404 GB/s, speedup 1x
+fused_generic 155.334 ms 0.643775 GB/s, speedup 1.00058x
+fused_rows 147.122 ms 0.679706 GB/s, speedup 1.05642x

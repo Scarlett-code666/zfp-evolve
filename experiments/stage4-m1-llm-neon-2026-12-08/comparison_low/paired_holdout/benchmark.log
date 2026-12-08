@@ -1,0 +1,2 @@
+["<run>/comparison_low/paired_holdout/bench", "<run>/data/Pf48.bin.f32", "500", "500", "100", "0.001", "9", "P_0.001", "<run>/comparison_low/paired_holdout/P_0.001.csv"]
+["<run>/comparison_low/paired_holdout/bench", "<run>/data/Pf48.bin.f32", "500", "500", "100", "0.0001", "9", "P_0.0001", "<run>/comparison_low/paired_holdout/P_0.0001.csv"]

@@ -1,0 +1,11 @@
+{
+  "comparison_tail_rows": 102,
+  "comparison_training_rows": 340,
+  "comparison_holdout_rows": 90,
+  "independent_cli_sessions": 9,
+  "neon_real_rows": 144,
+  "neon_tail_rows": 72
+}
+NEON vs separate geometric mean (real inputs): 1.054542
+NEON vs phase1_rows geometric mean (real inputs): 0.999167
+NEON vs rows geometric mean (real inputs): 1.000354

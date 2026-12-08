@@ -1,0 +1,28 @@
+2026-12-08T19:12:45+08:00 SHA-256 verified for TCf48.bin.f32: d170a0ce36a3eeb2f86598726d60cb1b5cc84cabdc76e036203eda994b213e31
+2026-12-08T19:12:45+08:00 Reusing frozen selection for trial 22
+2026-12-08T19:12:45+08:00 Reusing saved proposal seed_23/round1_model
+2026-12-08T19:12:45+08:00 Reusing saved proposal seed_23/no_feedback_model
+2026-12-08T19:12:45+08:00 Reusing validated raw timings in <run>/comparison_low/seed_23/round1
+2026-12-08T19:12:45+08:00 Codex seed_23/feedback_model
+2026-12-08T19:12:59+08:00 feedback_model ['rowptr', 'plane_local', 'local']
+2026-12-08T19:13:01+08:00 seed_23/round2 tail
+2026-12-08T19:13:01+08:00 seed_23/round2 TC_0.001
+2026-12-08T19:13:07+08:00 seed_23/round2 TC_0.0001
+2026-12-08T19:13:14+08:00 Frozen trial 23: {'feedback': 'plane_local', 'no_feedback': 'plane_local'}
+2026-12-08T19:13:14+08:00 Codex seed_24/round1_model
+2026-12-08T19:13:28+08:00 round1_model ['neon', 'local', 'rows']
+2026-12-08T19:13:28+08:00 Codex seed_24/no_feedback_model
+2026-12-08T19:13:42+08:00 no_feedback_model ['rowptr', 'scalar_unroll2', 'flat']
+2026-12-08T19:13:43+08:00 seed_24/round1 tail
+2026-12-08T19:13:43+08:00 seed_24/round1 TC_0.001
+2026-12-08T19:13:48+08:00 seed_24/round1 TC_0.0001
+2026-12-08T19:13:54+08:00 Codex seed_24/feedback_model
+2026-12-08T19:14:09+08:00 feedback_model ['plane_local', 'rowptr', 'scalar_unroll2']
+2026-12-08T19:14:09+08:00 seed_24/round2 tail
+2026-12-08T19:14:10+08:00 seed_24/round2 TC_0.001
+2026-12-08T19:14:16+08:00 seed_24/round2 TC_0.0001
+2026-12-08T19:14:25+08:00 Frozen trial 24: {'feedback': 'local', 'no_feedback': 'local'}
+2026-12-08T19:14:25+08:00 SHA-256 verified for Pf48.bin.f32: aeab396bf9c565544880ddeb665a4d98f9aeb65619a869adfea3936b46c2aff3
+2026-12-08T19:14:26+08:00 comparison_low/paired_holdout P_0.001
+2026-12-08T19:14:32+08:00 comparison_low/paired_holdout P_0.0001
+2026-12-08T19:14:41+08:00 All proposals and timed cases validated

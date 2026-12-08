@@ -1,0 +1,8 @@
+{
+  "thread_id": "experiment-id-006",
+  "candidates": [
+    "plane_local",
+    "scalar_unroll2",
+    "rowptr"
+  ]
+}

@@ -1,0 +1,5 @@
+Select exactly 3 new kernel transformations for round 1. Do not read or modify files, call tools, or run commands.
+Target: Apple M1, Apple clang 17, -mcpu=apple-m1 -O3 -ffp-contract=off. Maximize end-to-end ZFP corrected decode throughput while preserving bit-identical FP32 output via separate FP64 multiply and add. Candidates only change the affine correction inside the decode loop.
+Allowed new names and descriptions: {"neon": "explicit two-lane FP64 ARM NEON", "local": "transform 64 contiguous values before copying", "rows": "4-value scalar row unroll", "flat": "flatten the row index", "scalar_unroll2": "two-row scalar unroll", "rowptr": "advance row pointers incrementally", "plane_local": "transform 16 values before copying"}.
+Previous training speedups vs separate: null.
+Return only JSON in the form {"candidates":["name","name","name"]}.

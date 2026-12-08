@@ -1,0 +1,31 @@
+Stage 4 发布归档
+2026-12-08
+
+REPORT.txt 保留原实验报告。comparison_low/ 含三组对照的协议、模型提案、
+CLI 事件、逐次训练与同批留出数据。comparison/ 和 preflight/ 留存首次
+启动和预检证据。neon_real/ 与 neon_tail/ 包含 ARM64 汇编、真实输入、
+合成尾块的逐次计时和参考正确性数据。输入场以名称和 SHA-256 标识，原始
+温度、气压二进制数据可通过复现脚本获取。
+
+所有 36 份 CSV 按原字节复制。公开日志中的本地目录、机器名和运行标识已
+替换。每个运行标识保持一致映射，便于核对独立会话与重试。校验清单
+SHA256SUMS 对应公开归档本身。logs/archived_verification.log 是用归档
+副本重新验证 9 个完成的 CLI 会话和 748 条主实验计时的日志。参考诊断的
+单独计时与数值误差见 neon_real/reference/。
+
+从当前目录审核归档数据
+
+  shasum -a 256 -c SHA256SUMS
+  python3 -B verify_results.py --comparison comparison_low --neon neon_real --tail neon_tail --summary neon_recheck.csv
+
+在已登录的原生 Apple M1 上复跑
+
+  git clone https://github.com/LLNL/zfp.git harness/upstream
+  git -C harness/upstream checkout "$(cat harness/UPSTREAM_COMMIT)"
+  cp -R ../stage3-m1-encode-2026-12-08/upstream-overlay/src/. harness/upstream/src/
+  bash harness/stage3/fetch_data.sh "$PWD/data"
+  (cd harness && CC=clang CXX=clang++ EXTRA_FLAGS=-mcpu=apple-m1 bash build.sh)
+  python3 -B run_comparison.py --data data --out comparison_new
+  bash run_neon.sh neon_new
+
+复跑模型提案将使用新的 Codex CLI 会话。原始两个实验目录和位置互相独立。

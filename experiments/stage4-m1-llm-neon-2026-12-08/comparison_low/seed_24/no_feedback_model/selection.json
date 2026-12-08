@@ -1,0 +1,9 @@
+{
+  "thread_id": "experiment-id-020",
+  "candidates": [
+    "rowptr",
+    "scalar_unroll2",
+    "flat"
+  ],
+  "events": "events.jsonl"
+}

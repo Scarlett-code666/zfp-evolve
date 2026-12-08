@@ -1,0 +1,9 @@
+{
+  "thread_id": "experiment-id-010",
+  "candidates": [
+    "rowptr",
+    "plane_local",
+    "local"
+  ],
+  "events": "attempt_2/events.jsonl"
+}

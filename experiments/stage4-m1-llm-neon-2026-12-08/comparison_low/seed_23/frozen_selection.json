@@ -1,0 +1,34 @@
+{
+  "seed": 23,
+  "round1": [
+    "neon",
+    "rows",
+    "scalar_unroll2"
+  ],
+  "arms": {
+    "feedback": [
+      "neon",
+      "rowptr",
+      "plane_local",
+      "local"
+    ],
+    "no_feedback": [
+      "neon",
+      "local",
+      "plane_local",
+      "rowptr"
+    ]
+  },
+  "round2_scores": {
+    "plane_local": 1.048801458475906,
+    "local": 1.0487886516917728,
+    "rowptr": 1.0370321366966697,
+    "separate": 1.0,
+    "phase1_rows": 1.0486087455419921,
+    "neon": 1.048537750944436
+  },
+  "winners": {
+    "feedback": "plane_local",
+    "no_feedback": "plane_local"
+  }
+}

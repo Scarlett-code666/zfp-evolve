@@ -1,0 +1,322 @@
+5:_decode_rows:                           ; @decode_rows
+139:	fcvtl2	v2.2d, v0.4s
+140:	fcvtl	v0.2d, v0.2s
+142:	fmul.2d	v0, v0, v3[0]
+145:	fmul.2d	v2, v2, v3[0]
+147:	fadd.2d	v2, v2, v4
+148:	fadd.2d	v0, v0, v4
+149:	fcvtn	v0.2s, v0.2d
+150:	fcvtn2	v0.4s, v2.2d
+153:	fcvtl2	v0.2d, v1.4s
+154:	fcvtl	v1.2d, v1.2s
+155:	fmul.2d	v1, v1, v3[0]
+156:	fmul.2d	v0, v0, v3[0]
+157:	fadd.2d	v0, v0, v4
+158:	fadd.2d	v1, v1, v4
+159:	fcvtn	v1.2s, v1.2d
+160:	fcvtn2	v1.4s, v0.2d
+163:	fcvtl2	v2.2d, v0.4s
+164:	fcvtl	v0.2d, v0.2s
+165:	fmul.2d	v0, v0, v3[0]
+166:	fmul.2d	v2, v2, v3[0]
+167:	fadd.2d	v2, v2, v4
+168:	fadd.2d	v0, v0, v4
+169:	fcvtn	v0.2s, v0.2d
+170:	fcvtn2	v0.4s, v2.2d
+173:	fcvtl2	v0.2d, v1.4s
+174:	fcvtl	v1.2d, v1.2s
+175:	fmul.2d	v1, v1, v3[0]
+176:	fmul.2d	v0, v0, v3[0]
+177:	fadd.2d	v0, v0, v4
+178:	fadd.2d	v1, v1, v4
+179:	fcvtn	v1.2s, v1.2d
+180:	fcvtn2	v1.4s, v0.2d
+185:	fcvtl2	v2.2d, v0.4s
+186:	fcvtl	v0.2d, v0.2s
+187:	fmul.2d	v0, v0, v3[0]
+188:	fmul.2d	v2, v2, v3[0]
+189:	fadd.2d	v2, v2, v4
+190:	fadd.2d	v0, v0, v4
+191:	fcvtn	v0.2s, v0.2d
+192:	fcvtn2	v0.4s, v2.2d
+194:	fcvtl2	v0.2d, v1.4s
+195:	fcvtl	v1.2d, v1.2s
+196:	fmul.2d	v1, v1, v3[0]
+197:	fmul.2d	v0, v0, v3[0]
+198:	fadd.2d	v0, v0, v4
+199:	fadd.2d	v1, v1, v4
+200:	fcvtn	v1.2s, v1.2d
+201:	fcvtn2	v1.4s, v0.2d
+204:	fcvtl2	v2.2d, v0.4s
+205:	fcvtl	v0.2d, v0.2s
+206:	fmul.2d	v0, v0, v3[0]
+207:	fmul.2d	v2, v2, v3[0]
+208:	fadd.2d	v2, v2, v4
+209:	fadd.2d	v0, v0, v4
+210:	fcvtn	v0.2s, v0.2d
+211:	fcvtn2	v0.4s, v2.2d
+213:	fcvtl2	v0.2d, v1.4s
+214:	fcvtl	v1.2d, v1.2s
+215:	fmul.2d	v1, v1, v3[0]
+216:	fmul.2d	v0, v0, v3[0]
+217:	fadd.2d	v0, v0, v4
+218:	fadd.2d	v1, v1, v4
+219:	fcvtn	v1.2s, v1.2d
+220:	fcvtn2	v1.4s, v0.2d
+225:	fcvtl2	v2.2d, v0.4s
+226:	fcvtl	v0.2d, v0.2s
+227:	fmul.2d	v0, v0, v3[0]
+228:	fmul.2d	v2, v2, v3[0]
+229:	fadd.2d	v2, v2, v4
+230:	fadd.2d	v0, v0, v4
+231:	fcvtn	v0.2s, v0.2d
+232:	fcvtn2	v0.4s, v2.2d
+234:	fcvtl2	v0.2d, v1.4s
+235:	fcvtl	v1.2d, v1.2s
+236:	fmul.2d	v1, v1, v3[0]
+237:	fmul.2d	v0, v0, v3[0]
+238:	fadd.2d	v0, v0, v4
+239:	fadd.2d	v1, v1, v4
+240:	fcvtn	v1.2s, v1.2d
+241:	fcvtn2	v1.4s, v0.2d
+244:	fcvtl2	v2.2d, v0.4s
+245:	fcvtl	v0.2d, v0.2s
+246:	fmul.2d	v0, v0, v3[0]
+247:	fmul.2d	v2, v2, v3[0]
+248:	fadd.2d	v2, v2, v4
+249:	fadd.2d	v0, v0, v4
+250:	fcvtn	v0.2s, v0.2d
+251:	fcvtn2	v0.4s, v2.2d
+253:	fcvtl2	v0.2d, v1.4s
+254:	fcvtl	v1.2d, v1.2s
+255:	fmul.2d	v1, v1, v3[0]
+256:	fmul.2d	v0, v0, v3[0]
+257:	fadd.2d	v0, v0, v4
+258:	fadd.2d	v1, v1, v4
+259:	fcvtn	v1.2s, v1.2d
+260:	fcvtn2	v1.4s, v0.2d
+265:	fcvtl2	v2.2d, v0.4s
+266:	fcvtl	v0.2d, v0.2s
+267:	fmul.2d	v0, v0, v3[0]
+268:	fmul.2d	v2, v2, v3[0]
+269:	fadd.2d	v2, v2, v4
+270:	fadd.2d	v0, v0, v4
+271:	fcvtn	v0.2s, v0.2d
+272:	fcvtn2	v0.4s, v2.2d
+274:	fcvtl2	v0.2d, v1.4s
+275:	fcvtl	v1.2d, v1.2s
+276:	fmul.2d	v1, v1, v3[0]
+277:	fmul.2d	v0, v0, v3[0]
+278:	fadd.2d	v0, v0, v4
+279:	fadd.2d	v1, v1, v4
+280:	fcvtn	v1.2s, v1.2d
+281:	fcvtn2	v1.4s, v0.2d
+284:	fcvtl2	v2.2d, v0.4s
+285:	fcvtl	v0.2d, v0.2s
+286:	fmul.2d	v0, v0, v3[0]
+287:	fmul.2d	v2, v2, v3[0]
+288:	fadd.2d	v2, v2, v4
+289:	fadd.2d	v0, v0, v4
+290:	fcvtn	v0.2s, v0.2d
+291:	fcvtn2	v0.4s, v2.2d
+293:	fcvtl2	v0.2d, v1.4s
+294:	fcvtl	v1.2d, v1.2s
+295:	fmul.2d	v1, v1, v3[0]
+296:	fmul.2d	v0, v0, v3[0]
+297:	fadd.2d	v0, v0, v4
+298:	fadd.2d	v1, v1, v4
+299:	fcvtn	v1.2s, v1.2d
+300:	fcvtn2	v1.4s, v0.2d
+348:	fmul	d0, d0, d3
+349:	fadd	d0, d0, d1
+357:	fmul	d0, d0, d3
+358:	fadd	d0, d0, d1
+366:	fmul	d0, d0, d3
+367:	fadd	d0, d0, d1
+376:	fmul	d0, d0, d3
+377:	fadd	d0, d0, d1
+387:	fmul	d0, d0, d3
+388:	fadd	d0, d0, d1
+396:	fmul	d0, d0, d3
+397:	fadd	d0, d0, d1
+405:	fmul	d0, d0, d3
+406:	fadd	d0, d0, d1
+415:	fmul	d0, d0, d3
+416:	fadd	d0, d0, d1
+426:	fmul	d0, d0, d3
+427:	fadd	d0, d0, d1
+435:	fmul	d0, d0, d3
+436:	fadd	d0, d0, d1
+444:	fmul	d0, d0, d3
+445:	fadd	d0, d0, d1
+453:	fmul	d0, d0, d3
+454:	fadd	d0, d0, d1
+464:	fmul	d0, d0, d3
+465:	fadd	d0, d0, d1
+473:	fmul	d0, d0, d3
+474:	fadd	d0, d0, d1
+483:	fmul	d0, d0, d3
+484:	fadd	d0, d0, d1
+492:	fmul	d0, d0, d3
+493:	fadd	d0, d0, d1
+563:_decode_neon:                           ; @decode_neon
+698:	fcvtl	v2.2d, v0.2s
+699:	fcvtl2	v0.2d, v0.4s
+701:	fmul.2d	v2, v2, v3[0]
+704:	fmul.2d	v0, v0, v3[0]
+706:	fadd.2d	v0, v4, v0
+707:	fadd.2d	v2, v4, v2
+708:	fcvtn	v2.2s, v2.2d
+709:	fcvtn2	v2.4s, v0.2d
+712:	fcvtl	v0.2d, v1.2s
+713:	fcvtl2	v1.2d, v1.4s
+714:	fmul.2d	v0, v0, v3[0]
+715:	fmul.2d	v1, v1, v3[0]
+716:	fadd.2d	v1, v4, v1
+717:	fadd.2d	v0, v4, v0
+718:	fcvtn	v0.2s, v0.2d
+719:	fcvtn2	v0.4s, v1.2d
+722:	fcvtl	v2.2d, v0.2s
+723:	fcvtl2	v0.2d, v0.4s
+724:	fmul.2d	v2, v2, v3[0]
+725:	fmul.2d	v0, v0, v3[0]
+726:	fadd.2d	v0, v4, v0
+727:	fadd.2d	v2, v4, v2
+728:	fcvtn	v2.2s, v2.2d
+729:	fcvtn2	v2.4s, v0.2d
+732:	fcvtl	v0.2d, v1.2s
+733:	fcvtl2	v1.2d, v1.4s
+734:	fmul.2d	v0, v0, v3[0]
+735:	fmul.2d	v1, v1, v3[0]
+736:	fadd.2d	v1, v4, v1
+737:	fadd.2d	v0, v4, v0
+738:	fcvtn	v0.2s, v0.2d
+739:	fcvtn2	v0.4s, v1.2d
+744:	fcvtl	v2.2d, v0.2s
+745:	fcvtl2	v0.2d, v0.4s
+746:	fmul.2d	v2, v2, v3[0]
+747:	fmul.2d	v0, v0, v3[0]
+748:	fadd.2d	v0, v4, v0
+749:	fadd.2d	v2, v4, v2
+750:	fcvtn	v2.2s, v2.2d
+751:	fcvtn2	v2.4s, v0.2d
+753:	fcvtl	v0.2d, v1.2s
+754:	fcvtl2	v1.2d, v1.4s
+755:	fmul.2d	v0, v0, v3[0]
+756:	fmul.2d	v1, v1, v3[0]
+757:	fadd.2d	v1, v4, v1
+758:	fadd.2d	v0, v4, v0
+759:	fcvtn	v0.2s, v0.2d
+760:	fcvtn2	v0.4s, v1.2d
+763:	fcvtl	v2.2d, v0.2s
+764:	fcvtl2	v0.2d, v0.4s
+765:	fmul.2d	v2, v2, v3[0]
+766:	fmul.2d	v0, v0, v3[0]
+767:	fadd.2d	v0, v4, v0
+768:	fadd.2d	v2, v4, v2
+769:	fcvtn	v2.2s, v2.2d
+770:	fcvtn2	v2.4s, v0.2d
+772:	fcvtl	v0.2d, v1.2s
+773:	fcvtl2	v1.2d, v1.4s
+774:	fmul.2d	v0, v0, v3[0]
+775:	fmul.2d	v1, v1, v3[0]
+776:	fadd.2d	v1, v4, v1
+777:	fadd.2d	v0, v4, v0
+778:	fcvtn	v0.2s, v0.2d
+779:	fcvtn2	v0.4s, v1.2d
+784:	fcvtl	v2.2d, v0.2s
+785:	fcvtl2	v0.2d, v0.4s
+786:	fmul.2d	v2, v2, v3[0]
+787:	fmul.2d	v0, v0, v3[0]
+788:	fadd.2d	v0, v4, v0
+789:	fadd.2d	v2, v4, v2
+790:	fcvtn	v2.2s, v2.2d
+791:	fcvtn2	v2.4s, v0.2d
+793:	fcvtl	v0.2d, v1.2s
+794:	fcvtl2	v1.2d, v1.4s
+795:	fmul.2d	v0, v0, v3[0]
+796:	fmul.2d	v1, v1, v3[0]
+797:	fadd.2d	v1, v4, v1
+798:	fadd.2d	v0, v4, v0
+799:	fcvtn	v0.2s, v0.2d
+800:	fcvtn2	v0.4s, v1.2d
+803:	fcvtl	v2.2d, v0.2s
+804:	fcvtl2	v0.2d, v0.4s
+805:	fmul.2d	v2, v2, v3[0]
+806:	fmul.2d	v0, v0, v3[0]
+807:	fadd.2d	v0, v4, v0
+808:	fadd.2d	v2, v4, v2
+809:	fcvtn	v2.2s, v2.2d
+810:	fcvtn2	v2.4s, v0.2d
+812:	fcvtl	v0.2d, v1.2s
+813:	fcvtl2	v1.2d, v1.4s
+814:	fmul.2d	v0, v0, v3[0]
+815:	fmul.2d	v1, v1, v3[0]
+816:	fadd.2d	v1, v4, v1
+817:	fadd.2d	v0, v4, v0
+818:	fcvtn	v0.2s, v0.2d
+819:	fcvtn2	v0.4s, v1.2d
+824:	fcvtl	v2.2d, v0.2s
+825:	fcvtl2	v0.2d, v0.4s
+826:	fmul.2d	v2, v2, v3[0]
+827:	fmul.2d	v0, v0, v3[0]
+828:	fadd.2d	v0, v4, v0
+829:	fadd.2d	v2, v4, v2
+830:	fcvtn	v2.2s, v2.2d
+831:	fcvtn2	v2.4s, v0.2d
+833:	fcvtl	v0.2d, v1.2s
+834:	fcvtl2	v1.2d, v1.4s
+835:	fmul.2d	v0, v0, v3[0]
+836:	fmul.2d	v1, v1, v3[0]
+837:	fadd.2d	v1, v4, v1
+838:	fadd.2d	v0, v4, v0
+839:	fcvtn	v0.2s, v0.2d
+840:	fcvtn2	v0.4s, v1.2d
+843:	fcvtl	v2.2d, v0.2s
+844:	fcvtl2	v0.2d, v0.4s
+845:	fmul.2d	v2, v2, v3[0]
+846:	fmul.2d	v0, v0, v3[0]
+847:	fadd.2d	v0, v4, v0
+848:	fadd.2d	v2, v4, v2
+849:	fcvtn	v2.2s, v2.2d
+850:	fcvtn2	v2.4s, v0.2d
+852:	fcvtl	v0.2d, v1.2s
+853:	fcvtl2	v1.2d, v1.4s
+854:	fmul.2d	v0, v0, v3[0]
+855:	fmul.2d	v1, v1, v3[0]
+856:	fadd.2d	v1, v4, v1
+857:	fadd.2d	v0, v4, v0
+858:	fcvtn	v0.2s, v0.2d
+859:	fcvtn2	v0.4s, v1.2d
+907:	fmul	d0, d0, d3
+908:	fadd	d0, d0, d1
+916:	fmul	d0, d0, d3
+917:	fadd	d0, d0, d1
+925:	fmul	d0, d0, d3
+926:	fadd	d0, d0, d1
+935:	fmul	d0, d0, d3
+936:	fadd	d0, d0, d1
+946:	fmul	d0, d0, d3
+947:	fadd	d0, d0, d1
+955:	fmul	d0, d0, d3
+956:	fadd	d0, d0, d1
+964:	fmul	d0, d0, d3
+965:	fadd	d0, d0, d1
+974:	fmul	d0, d0, d3
+975:	fadd	d0, d0, d1
+985:	fmul	d0, d0, d3
+986:	fadd	d0, d0, d1
+994:	fmul	d0, d0, d3
+995:	fadd	d0, d0, d1
+1003:	fmul	d0, d0, d3
+1004:	fadd	d0, d0, d1
+1012:	fmul	d0, d0, d3
+1013:	fadd	d0, d0, d1
+1023:	fmul	d0, d0, d3
+1024:	fadd	d0, d0, d1
+1032:	fmul	d0, d0, d3
+1033:	fadd	d0, d0, d1
+1042:	fmul	d0, d0, d3
+1043:	fadd	d0, d0, d1
+1051:	fmul	d0, d0, d3
+1052:	fadd	d0, d0, d1

@@ -1,0 +1,202 @@
+{
+  "sol1": {
+    "model": "gpt-6.2-sol",
+    "feedback": "",
+    "choices": [
+      "avx2unroll",
+      "avx2",
+      "scalar_unroll2",
+      "luna"
+    ],
+    "usage": {
+      "input_tokens": 18025,
+      "cached_input_tokens": 13952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 18048,
+    "rate_units": 9771.2,
+    "seconds": null
+  },
+  "astra1": {
+    "model": "gpt-6.2-astra",
+    "feedback": "",
+    "choices": [
+      "avx2",
+      "avx2unroll",
+      "rowptr",
+      "luna"
+    ],
+    "usage": {
+      "input_tokens": 18616,
+      "cached_input_tokens": 13824,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 21,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 18637,
+    "rate_units": 44705.6,
+    "seconds": null
+  },
+  "Sol2": {
+    "model": "gpt-6.2-sol",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299]]}, {\"best\": \"avx2\", \"train\": 1.009591, \"attempts\": [[\"avx2\", 1.009591]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"scalar_unroll2\", 0.991079]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"luna\", 0.956388]]}]",
+    "choices": [
+      "astra_luna",
+      "astra_sol",
+      "flat",
+      "rowptr"
+    ],
+    "usage": {
+      "input_tokens": 18811,
+      "cached_input_tokens": 13952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 17,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 18828,
+    "rate_units": 11283.2,
+    "seconds": 13.905035799999496
+  },
+  "Astra2": {
+    "model": "gpt-6.2-astra",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2\", \"train\": 1.009591, \"attempts\": [[\"avx2\", 1.009591]]}, {\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"rowptr\", 0.997269]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"luna\", 0.956388]]}]",
+    "choices": [
+      "avx2unroll",
+      "avx2",
+      "scalar_unroll2",
+      "astra"
+    ],
+    "usage": {
+      "input_tokens": 18758,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 18780,
+    "rate_units": 150944.0,
+    "seconds": 14.153830799999923
+  },
+  "Astra-Sol2": {
+    "model": "gpt-6.2-sol",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2\", \"train\": 1.009591, \"attempts\": [[\"avx2\", 1.009591]]}, {\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"rowptr\", 0.997269]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"luna\", 0.956388]]}]",
+    "choices": [
+      "flat",
+      "scalar_unroll2",
+      "astra",
+      "sol"
+    ],
+    "usage": {
+      "input_tokens": 18809,
+      "cached_input_tokens": 13952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 18825,
+    "rate_units": 11269.2,
+    "seconds": 13.501002099999823
+  },
+  "Sol-Terra2": {
+    "model": "gpt-6.1-terra",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299]]}, {\"best\": \"avx2\", \"train\": 1.009591, \"attempts\": [[\"avx2\", 1.009591]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"scalar_unroll2\", 0.991079]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"luna\", 0.956388]]}]",
+    "choices": [
+      "avx2",
+      "avx2unroll",
+      "rowptr",
+      "astra"
+    ],
+    "usage": {
+      "input_tokens": 17327,
+      "cached_input_tokens": 12288,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 20,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 17347,
+    "rate_units": 5753.4,
+    "seconds": 12.751910599999974
+  },
+  "Sol3": {
+    "model": "gpt-6.2-sol",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299], [\"astra_luna\", 0.987751]]}, {\"best\": \"avx2\", \"train\": 1.009591, \"attempts\": [[\"avx2\", 1.009591], [\"astra_sol\", 0.989324]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"scalar_unroll2\", 0.991079], [\"flat\", 0.997593]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"luna\", 0.956388], [\"rowptr\", 0.997269]]}]",
+    "choices": [
+      "astra",
+      "sol",
+      "rows",
+      "plane_local"
+    ],
+    "usage": {
+      "input_tokens": 18851,
+      "cached_input_tokens": 13952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 21
+    },
+    "tokens": 18888,
+    "rate_units": 11563.2,
+    "seconds": 15.159716500000286
+  },
+  "Astra3": {
+    "model": "gpt-6.2-astra",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2\", 1.009591], [\"avx2unroll\", 1.012299]]}, {\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299], [\"avx2\", 1.009591]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"rowptr\", 0.997269], [\"scalar_unroll2\", 0.991079]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"luna\", 0.956388], [\"astra\", 0.995535]]}]",
+    "choices": [
+      "flat",
+      "sol",
+      "avx2unroll",
+      "avx2"
+    ],
+    "usage": {
+      "input_tokens": 18805,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 19,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 18824,
+    "rate_units": 151200.0,
+    "seconds": 15.582644799999798
+  },
+  "Astra-Sol3": {
+    "model": "gpt-6.2-sol",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2\", \"train\": 1.009591, \"attempts\": [[\"avx2\", 1.009591], [\"flat\", 0.997593]]}, {\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299], [\"scalar_unroll2\", 0.991079]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"rowptr\", 0.997269], [\"astra\", 0.995535]]}, {\"best\": \"sol\", \"train\": 1.006802, \"attempts\": [[\"luna\", 0.956388], [\"sol\", 1.006802]]}]",
+    "choices": [
+      "avx2unroll",
+      "avx2",
+      "astra_sol",
+      "astra_luna"
+    ],
+    "usage": {
+      "input_tokens": 18847,
+      "cached_input_tokens": 13952,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 22,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 18869,
+    "rate_units": 11405.2,
+    "seconds": 14.913946199999373
+  },
+  "Sol-Terra3": {
+    "model": "gpt-6.1-terra",
+    "feedback": "\nOnly your own four chains' measurements (A-D): [{\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2unroll\", 1.012299], [\"avx2\", 1.009591]]}, {\"best\": \"avx2unroll\", \"train\": 1.012299, \"attempts\": [[\"avx2\", 1.009591], [\"avx2unroll\", 1.012299]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"scalar_unroll2\", 0.991079], [\"rowptr\", 0.997269]]}, {\"best\": \"phase1_rows\", \"train\": 1.0, \"attempts\": [[\"luna\", 0.956388], [\"astra\", 0.995535]]}]",
+    "choices": [
+      "sol",
+      "astra_sol",
+      "flat",
+      "astra_luna"
+    ],
+    "usage": {
+      "input_tokens": 17372,
+      "cached_input_tokens": 12288,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16,
+      "reasoning_output_tokens": 0
+    },
+    "tokens": 17388,
+    "rate_units": 5778.4,
+    "seconds": 15.42057130000012
+  }
+}

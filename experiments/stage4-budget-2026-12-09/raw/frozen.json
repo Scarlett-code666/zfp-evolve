@@ -1,0 +1,174 @@
+{
+  "caps": {
+    "tokens": 52783,
+    "rate_units": 21303.0
+  },
+  "arms": {
+    "Sol": {
+      "full": "avx2unroll",
+      "tokens": 55764,
+      "rate_units": 32617.600000000002,
+      "matched": "avx2unroll",
+      "matched_rounds": 2,
+      "matched_cost": "avx2unroll",
+      "matched_cost_rounds": 2
+    },
+    "Astra": {
+      "full": "avx2unroll",
+      "tokens": 56241,
+      "rate_units": 346849.6,
+      "matched": "avx2unroll",
+      "matched_rounds": 2,
+      "matched_cost": "phase1_rows",
+      "matched_cost_rounds": 0
+    },
+    "Astra-Sol": {
+      "full": "avx2unroll",
+      "tokens": 56331,
+      "rate_units": 67380.0,
+      "matched": "avx2unroll",
+      "matched_rounds": 2,
+      "matched_cost": "phase1_rows",
+      "matched_cost_rounds": 0
+    },
+    "Sol-Terra": {
+      "full": "avx2unroll",
+      "tokens": 52783,
+      "rate_units": 21303.0,
+      "matched": "avx2unroll",
+      "matched_rounds": 3,
+      "matched_cost": "avx2unroll",
+      "matched_cost_rounds": 3
+    }
+  },
+  "chains": {
+    "Sol": [
+      {
+        "call": "sol1",
+        "choices": [
+          "avx2unroll",
+          "avx2",
+          "scalar_unroll2",
+          "luna"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Sol2",
+        "choices": [
+          "astra_luna",
+          "astra_sol",
+          "flat",
+          "rowptr"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Sol3",
+        "choices": [
+          "astra",
+          "sol",
+          "rows",
+          "plane_local"
+        ],
+        "best": "avx2unroll"
+      }
+    ],
+    "Astra": [
+      {
+        "call": "astra1",
+        "choices": [
+          "avx2",
+          "avx2unroll",
+          "rowptr",
+          "luna"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Astra2",
+        "choices": [
+          "avx2unroll",
+          "avx2",
+          "scalar_unroll2",
+          "astra"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Astra3",
+        "choices": [
+          "flat",
+          "sol",
+          "avx2unroll",
+          "avx2"
+        ],
+        "best": "avx2unroll"
+      }
+    ],
+    "Astra-Sol": [
+      {
+        "call": "astra1",
+        "choices": [
+          "avx2",
+          "avx2unroll",
+          "rowptr",
+          "luna"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Astra-Sol2",
+        "choices": [
+          "flat",
+          "scalar_unroll2",
+          "astra",
+          "sol"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Astra-Sol3",
+        "choices": [
+          "avx2unroll",
+          "avx2",
+          "astra_sol",
+          "astra_luna"
+        ],
+        "best": "avx2unroll"
+      }
+    ],
+    "Sol-Terra": [
+      {
+        "call": "sol1",
+        "choices": [
+          "avx2unroll",
+          "avx2",
+          "scalar_unroll2",
+          "luna"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Sol-Terra2",
+        "choices": [
+          "avx2",
+          "avx2unroll",
+          "rowptr",
+          "astra"
+        ],
+        "best": "avx2unroll"
+      },
+      {
+        "call": "Sol-Terra3",
+        "choices": [
+          "sol",
+          "astra_sol",
+          "flat",
+          "astra_luna"
+        ],
+        "best": "avx2unroll"
+      }
+    ]
+  }
+}

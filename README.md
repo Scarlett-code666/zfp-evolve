@@ -11,15 +11,10 @@
 | Stage 3 · 统计量守恒编码 | `direct_recon` 在编码过程中直接重建数据，省去计算校正参数所需的一次解码，同时校验逐点误差、总和与平方和漂移。 | M1 新数据相对 `fast_fit` 的编码加速为 **1.2266×**、往返加速为 **1.1642×**，24/24 次校正输出逐位一致。六个 Isabel 工况均提速，Nyx 两档为 0.9727× 和 1.0390×。[消融实验](https://github.com/Scarlett-code666/zfp-evolve/tree/7dee1d3/experiments/stage3-m1-encode-2026-12-08) · [新数据复测](https://github.com/Scarlett-code666/zfp-evolve/blob/d217c2a/experiments/m1-fresh-data-2026-12-09/REPORT.txt) |
 | Stage 4 · M1 反馈对照 | 让 Sol 在有、无训练计时反馈的条件下选择校正解码内核，并验证显式 NEON 实现。 | 三组配对试验中，两臂各组选中同一内核。显式 NEON 相对分开解码和校正快 **5.45%**，相对已有融合基线 `phase1_rows` 为 **0.99917×**。[M1 报告](https://github.com/Scarlett-code666/zfp-evolve/blob/960d382/experiments/stage4-m1-llm-neon-2026-12-08/REPORT.txt) |
 | Stage 4 · x86 多模型 | 比较 Astra、Sol、Luna 独立提案，以及 Astra→Sol、Astra→Luna 接力提案。 | Astra 在温度训练场胜出；Sol 相对 `phase1_rows` 在气压留出场及追加风速场分别达到 **1.0337×、1.0133×**，在温度场为 0.9577×。371 条计时记录通过逐位校验；每组仅采样一个提案。[五组结果与原始计时](https://github.com/Scarlett-code666/zfp-evolve/tree/5eb60f53b66b36fb23685acb3e2fe4400fd662d2/experiments/stage4-astra-luna-x86-2026-12-09) |
+| Stage 4 · 同预算搜索 | 四组共享主线与 Stage 3 历史，在 13 个已有内核中按训练反馈选择，每组四条链、三轮。 | Sol、Astra、Astra→Sol、Sol→Terra 在等尝试数及共同 token 上限下选中同一 AVX2 内核。新字段 V48/W48 平均 **1.0066×**，压缩比和误差相同。Sol→Terra 的模型成本单位最低，较 Sol 全程少 **34.7%**。[成本、逐工况误差与冻结结果](experiments/stage4-budget-2026-12-09/README.md) |
 | FastEvolve · 块形状搜索 | 从主线自适应策略出发，评估六个新块形状，再选一个互补形状做双路试压。 | 单形状保留原种子。双形状在三个数据集的原留出区、新区域分别额外省 **0.303%、0.275%**，编码耗时增加 **19.0%、18.3%**。默认仍用单形状。[方法、原始数据与复跑命令](experiments/fastevolve-size-2026-12-09/README.md) |
 
 吞吐、文件体积、守恒编码和校正解码分别使用各自的基线。表中加速比大于 1 表示更快，各阶段的百分比应独立解读。
-
-### 下一轮拟验证：相同搜索成本下，模型接力是否值得？
-
-Stage 4 的每组模型只提出一个候选。下一轮可借鉴 Strong-First Parallel Greedy Search：开几条独立搜索链，每条链都从本链通过校验且实测最快的版本继续修改。先比较同一模型的单链与多链，再固定链数比较 Sol 全程、Astra 全程、Astra→Sol 和 Sol→Luna；将 FastEvolve 加入同一评测器作为进化搜索对照。每组从同一内核出发，使用相同的训练字段和多个随机种子。
-
-分别按尝试数和模型成本绘制最佳训练速度曲线，记录输入、缓存与输出 token、失败调用和编译评测耗时；用独立字段复测预算内选出的冻结版本，比较相对 `phase1_rows` 的解码速度和逐位正确性。原论文在四条链中各用强模型完成前 30 次尝试，再交给较低成本模型；zfp 的切换点需在开发集上确定。这是待验证的设计。[论文第 7.3 节](https://arxiv.org/html/2612.04951v1#S7.SS3)
 
 ## 等误差下减少存储体积
 

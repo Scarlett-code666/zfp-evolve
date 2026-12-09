@@ -1,0 +1,14 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "gcc": "16.1.0",
+  "flags": [
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off"
+  ],
+  "zfp_source_sha256": {
+    "src": "7eae84d2f7c6a1e6fc481591808c532216a7638aad6d0871cfc20007bf5d7d72",
+    "include": "74db010ad37d57315a2fa6f89b527b2358830bd088aafdc379dd99c16fc4291e"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "task": "Propose one portable C optimization within the fused ZFP full-block affine scatter, with 4x4x4 FP32 input, FP64 multiply and add, strided FP32 output, and an unchanged tail path. Optimize end-to-end on x86-64 GCC -O3 -march=native -ffp-contract=off. No alignment assumptions, threading or changes outside the store loop. Known alternatives include flat, temporary blocks or planes, pointer increments and two-row unroll.",
+  "effort": "low",
+  "protocol": "Independent initial proposals in separate context-free sessions. In each follow-up, the same downstream session received one common Astra parent description. Candidates were manually translated to C by the coordinator. No proposal had access to training or holdout timings. No per-call token/cost matching.",
+  "followup": "For the combined arm, specialize this Astra proposal: 'For a pair of rows, one loop of j=0..7, contiguous q, output offset (j>>2)*sy+(j&3), f64 mul/add.' Suggest one distinct concrete implementation using this idea as the parent.",
+  "arms": [
+    {
+      "arm": "astra",
+      "models": "gpt-6.2-astra",
+      "name": "Paired-row eight-lane loop",
+      "proposal": "For each full plane, process rows 0–1 and 2–3 as pairs. Use one fixed eight-iteration loop per pair, reading qpair[j] contiguously and storing to dstpair[(j >> 2) * sy + (j & 3)]. Keep the multiply and add in double and cast once at the store."
+    },
+    {
+      "arm": "sol",
+      "models": "gpt-6.2-sol",
+      "name": "Opposite-plane row pairing",
+      "proposal": "Process planes (0, 2) and (1, 3) in pairs. At each row index, explicitly load and correct the four contiguous values from each plane, then issue both four-value stores to their respective strided destinations."
+    },
+    {
+      "arm": "luna",
+      "models": "gpt-6-luna",
+      "name": "Plane-paired rows",
+      "proposal": "In each plane, process the four rows in pairs. For each row pair, keep separate output pointers and unroll four columns, computing and storing one value to each row per column."
+    },
+    {
+      "arm": "astra_sol",
+      "models": "gpt-6.2-astra -> gpt-6.2-sol",
+      "name": "Indexed row pointers",
+      "proposal": "Precompute float *rows[2] = {dst, dst + sy} for each row pair. Keep Astra’s single eight-iteration loop and contiguous q[j] loads, but write to rows[j >> 2][j & 3]."
+    },
+    {
+      "arm": "astra_luna",
+      "models": "gpt-6.2-astra -> gpt-6-luna",
+      "name": "Two-row split streams",
+      "proposal": "For each row pair, run one unrolled eight-value loop over contiguous q; derive each destination as row0 + j for j < 4 and row1 + (j - 4) otherwise."
+    }
+  ]
+}

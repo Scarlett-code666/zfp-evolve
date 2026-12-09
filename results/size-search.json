@@ -1,0 +1,771 @@
+{
+  "winner": {
+    "tile": [
+      4,
+      24,
+      24
+    ],
+    "layouts": "all",
+    "center": true,
+    "max_level": 4,
+    "quant": false,
+    "affine": true
+  },
+  "relative_bounds": [
+    0.001,
+    0.0001,
+    1e-05
+  ],
+  "development": [
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9953614665352103
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9950382104601008
+    },
+    {
+      "policy": {
+        "tile": [
+          8,
+          32,
+          32
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9951008738164958
+    },
+    {
+      "policy": {
+        "tile": [
+          32,
+          64,
+          96
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9989907674610151
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "axes",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9842601523266322
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "planes",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9953614665352103
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9842601523266322
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9745698135960958
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9944961406133555
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": true,
+        "affine": false
+      },
+      "byte_ratio": 0.9953614665352103
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9536167704450902
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9511773717091532
+    },
+    {
+      "policy": {
+        "tile": [
+          8,
+          32,
+          32
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9494562264172127
+    },
+    {
+      "policy": {
+        "tile": [
+          32,
+          64,
+          96
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9690935800303656
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "axes",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9363558337420173
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "planes",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9490120959660792
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9320071686649338
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9530693292981036
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9339579115415334
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": false,
+        "max_level": 3,
+        "quant": true,
+        "affine": true
+      },
+      "byte_ratio": 0.9536167704450902
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "volume",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9723784004748988
+    },
+    {
+      "policy": {
+        "tile": [
+          8,
+          32,
+          32
+        ],
+        "layouts": "volume",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9711466540149566
+    },
+    {
+      "policy": {
+        "tile": [
+          32,
+          64,
+          96
+        ],
+        "layouts": "volume",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9816609513432749
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "axes",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9601375354647562
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "planes",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9692904723673501
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9549797281895832
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": false
+      },
+      "byte_ratio": 0.9694927225624134
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "volume",
+        "center": true,
+        "max_level": 3,
+        "quant": true,
+        "affine": false
+      },
+      "byte_ratio": 0.9745698135960958
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9145934462216874
+    },
+    {
+      "policy": {
+        "tile": [
+          8,
+          32,
+          32
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9207393403522544
+    },
+    {
+      "policy": {
+        "tile": [
+          32,
+          64,
+          96
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9448335351979753
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 3,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9311737386565967
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9112432948537844
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 3,
+        "quant": true,
+        "affine": true
+      },
+      "byte_ratio": 0.9318974616024781
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.8887661096660725
+    },
+    {
+      "policy": {
+        "tile": [
+          8,
+          32,
+          32
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.8960661266136026
+    },
+    {
+      "policy": {
+        "tile": [
+          32,
+          64,
+          96
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9390443040939037
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "axes",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9154950774862437
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "planes",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9294481626643838
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9104284325519042
+    },
+    {
+      "policy": {
+        "tile": [
+          16,
+          48,
+          48
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 4,
+        "quant": true,
+        "affine": true
+      },
+      "byte_ratio": 0.9111360319180238
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "axes",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9098336491823777
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "planes",
+        "center": false,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9002231859754851
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.8848944698014288
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          24,
+          24
+        ],
+        "layouts": "all",
+        "center": false,
+        "max_level": 4,
+        "quant": true,
+        "affine": true
+      },
+      "byte_ratio": 0.8886430268974171
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          16,
+          16
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.8898825834509915
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          16,
+          32
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.8872615043270512
+    },
+    {
+      "policy": {
+        "tile": [
+          4,
+          32,
+          48
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.8905805855601845
+    },
+    {
+      "policy": {
+        "tile": [
+          8,
+          24,
+          24
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.892088355258406
+    },
+    {
+      "policy": {
+        "tile": [
+          1,
+          32,
+          48
+        ],
+        "layouts": "all",
+        "center": true,
+        "max_level": 4,
+        "quant": false,
+        "affine": true
+      },
+      "byte_ratio": 0.9699682141295531
+    }
+  ]
+}

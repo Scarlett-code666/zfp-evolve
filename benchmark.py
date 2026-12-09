@@ -24,7 +24,13 @@ class Zfp:
     def __init__(self, path):
         self.lib = ct.CDLL(str(path.resolve(strict=True)))
         signatures = {
+            "zfp_field_1d": (_PTR, _PTR, _INT, _SIZE),
+            "zfp_field_2d": (_PTR, _PTR, _INT, _SIZE, _SIZE),
             "zfp_field_3d": (_PTR, _PTR, _INT, _SIZE, _SIZE, _SIZE),
+            "zfp_field_alloc": (_PTR,),
+            "zfp_field_type": (_INT, _PTR),
+            "zfp_field_dimensionality": (_UINT, _PTR),
+            "zfp_field_size": (_SIZE, _PTR, ct.POINTER(_SIZE)),
             "zfp_field_set_pointer": (None, _PTR, _PTR),
             "zfp_field_free": (None, _PTR),
             "zfp_stream_open": (_PTR, _PTR),
@@ -38,6 +44,8 @@ class Zfp:
             "zfp_stream_rewind": (None, _PTR),
             "zfp_compress": (_SIZE, _PTR, _PTR),
             "zfp_decompress": (_SIZE, _PTR, _PTR),
+            "zfp_write_header": (_SIZE, _PTR, _PTR, _UINT),
+            "zfp_read_header": (_SIZE, _PTR, _PTR, _UINT),
             "stream_open": (_PTR, _PTR, _SIZE),
             "stream_close": (None, _PTR),
         }
@@ -52,12 +60,13 @@ class Encoder:
         self.lib = zfp.lib
         self.data = data
         scalar_type = {"int32": 1, "int64": 2, "float32": 3, "float64": 4}[data.dtype.name]
-        self.field = self.lib.zfp_field_3d(data.ctypes.data, scalar_type, *data.shape[::-1])
+        make_field = getattr(self.lib, f"zfp_field_{data.ndim}d")
+        self.field = make_field(data.ctypes.data, scalar_type, *data.shape[::-1])
         self.stream = self.lib.zfp_stream_open(None)
         if mode == "accuracy":
             self.lib.zfp_stream_set_accuracy(self.stream, setting)
         elif mode == "rate":
-            self.lib.zfp_stream_set_rate(self.stream, setting, scalar_type, 3, 0)
+            self.lib.zfp_stream_set_rate(self.stream, setting, scalar_type, data.ndim, 0)
         elif mode == "precision":
             self.lib.zfp_stream_set_precision(self.stream, setting)
         else:
@@ -75,8 +84,10 @@ class Encoder:
         self.lib.zfp_stream_close(self.stream)
         self.lib.zfp_field_free(self.field)
 
-    def compress(self):
+    def compress(self, header=False):
         self.lib.zfp_stream_rewind(self.stream)
+        if header and not self.lib.zfp_write_header(self.stream, self.field, 7):
+            raise ValueError("array shape cannot be stored in a native zfp header")
         start = time.perf_counter_ns()
         size = self.lib.zfp_compress(self.stream, self.field)
         elapsed = time.perf_counter_ns() - start
@@ -85,6 +96,8 @@ class Encoder:
         return size, elapsed
 
     def decode(self, payload):
+        if len(payload) > len(self.buffer):
+            raise ValueError("payload exceeds zfp's maximum size for this field")
         restored = np.empty_like(self.data)
         ct.memmove(self.buffer, payload, len(payload))
         self.lib.zfp_field_set_pointer(self.field, restored.ctypes.data)

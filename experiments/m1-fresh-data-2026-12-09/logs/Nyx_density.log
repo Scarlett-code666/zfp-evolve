@@ -1,0 +1,9 @@
+data/nyx_baryon_z192_288.f32: OK
+2026-12-09T10:02:27+0800
+Nyx_density_0.001 round 1/3 passed
+Nyx_density_0.001 round 2/3 passed
+Nyx_density_0.001 round 3/3 passed
+2026-12-09T10:02:33+0800
+Nyx_density_0.0001 round 1/3 passed
+Nyx_density_0.0001 round 2/3 passed
+Nyx_density_0.0001 round 3/3 passed

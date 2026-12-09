@@ -1,0 +1,15 @@
+2026-12-09T10:00:40+0800
+Darwin <m1-host> 24.6.0 Darwin Kernel Version 24.6.0: Sun Aug 23 20:35:37 PDT 2026; root:xnu-11417.140.69.712.69~1/RELEASE_ARM64_T8103 arm64
+ProductName:		macOS
+ProductVersion:		15.8.1
+BuildVersion:		24H32
+      Model Identifier: MacBookAir10,1
+      Chip: Apple M1
+      Total Number of Cores: 8 (4 performance and 4 efficiency)
+      Memory: 8 GB
+Now drawing from 'AC Power'
+Apple clang version 17.0.0 (clang-1700.0.13.5)
+Target: arm64-apple-darwin24.6.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
+-mcpu=apple-m1 -O3 -ffp-contract=off

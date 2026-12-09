@@ -1,0 +1,23 @@
+M1 新数据复测归档 · 2026-12-09
+
+REPORT.txt 是原实验报告。runs/ 和 screening/ 分别保留真实工况与合成
+用例的逐次原始计时。summary.csv 已由归档中的 CSV 重新计算，结果与原始
+汇总逐字节一致。日志中的主机名已替换。公开数据的地址、尺寸和校验和见
+data/input_provenance.json。
+
+复核归档
+
+  shasum -a 256 -c SHA256SUMS
+
+复测使用同分支 Stage 3 目录中的上游补丁。把 input_provenance.json 指定
+的原始场放到 data/，以 URL 文件名保存。然后从本目录执行以下命令。
+
+  git clone https://github.com/LLNL/zfp.git harness/upstream
+  git -C harness/upstream checkout "$(cat harness/UPSTREAM_COMMIT)"
+  cp -R ../stage3-m1-encode-2026-12-08/upstream-overlay/src/. harness/upstream/src/
+  python3 -B prepare_bench.py
+  (cd harness && CC=clang CXX=clang++ EXTRA_FLAGS=-mcpu=apple-m1 bash build.sh)
+  (cd harness && clang++ -std=c++17 -mcpu=apple-m1 -O3 -ffp-contract=off -Iupstream/include -Isrc stage3/fresh_encode.cpp build/fused_decode.o upstream/lib/libzfp.a -lm -o build/fresh_encode)
+
+新一轮输出请使用独立目录。run_case.sh 与 run_remaining.sh 保留了本轮
+的输入哈希、每组重复数和误差界。crop_nyx.py 先验证完整数据，再裁切样本。

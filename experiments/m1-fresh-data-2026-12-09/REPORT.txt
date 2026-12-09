@@ -1,0 +1,37 @@
+M1 新数据复测 — 2026-12-09（北京时间）
+
+对象是 SDRBench Isabel 第 12、36 时次的气压和第 24 时次的温度，以及 Nyx 的重子密度。
+Isabel 使用完整的 500×500×100 FP32 场。Nyx 全量 SHA-256 验证后取 z=[192,288)，
+x/y 各 512 个点。此前 Stage 3/4 使用 Isabel 第 48 时次。这次比较的三个版本
+是 fast_fit、direct_recon、direct_stats。每种数据测 1e-3 和 1e-4 两个相对误差界，
+每工况交错跑三轮。保留了同程序的逐点、守恒和码流检查，额外逐轮比较 fast_fit。
+
+原生 Apple M1 / Apple Clang 17 / -mcpu=apple-m1 -O3 -ffp-contract=off。
+没有绑核。第一个工况开始时其余文件仍在后台获取，三个候选交错计时。
+下表是中位编码时间的比值，数值大于 1 表示更快。
+
+样本           相对误差界    direct_recon 对 fast_fit  逐轮比值范围
+Isabel_P12       0.001        1.2037×                    0.645–2.181×
+Isabel_P12       0.0001       1.3138×                    1.196–1.673×
+Isabel_TC24      0.001        1.3557×                    1.272–1.370×
+Isabel_TC24      0.0001       1.4033×                    1.403–2.475×
+Isabel_P36       0.001        1.2580×                    1.254–1.259×
+Isabel_P36       0.0001       1.3392×                    1.334–1.351×
+Nyx_density      0.001        0.9727×                    0.968–0.998×
+Nyx_density      0.0001       1.0390×                    1.034–1.051×
+
+真实工况的编码几何平均加速 1.2266×，往返 1.1642×。
+六个 Isabel 工况中位数均提速，Nyx 一档略快、一档略慢。
+direct_stats 的编码几何平均加速 1.2128×，校正输出与 fast_fit 逐位一致 6/24 次。
+direct_recon 与 fast_fit 逐位一致 24/24 次。
+全部 90 条真实与合成计时记录通过逐点误差及守恒门槛，10,000 个块级测试通过。
+真实工况最大归一化和漂移 1.62e-08，平方和漂移 4.1e-08。
+各轮都验证了直接重建结果与原版解码的校正前浮点输出和码流一致。
+
+原始计时在 runs/ 和 screening/。逐工况汇总及正确性字段在 summary.csv。
+数据完整性、输入与日志见 logs/、data/nyx_crop.sha256 和 run_case.sh。
+历史 Stage 3/4 的 124 个文件哈希复核一致。
+
+数据目录
+https://huggingface.co/datasets/sdrbench/hurricane-isabel
+https://huggingface.co/datasets/sdrbench/nyx

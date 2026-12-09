@@ -1,0 +1,98 @@
+[
+  {
+    "variant": "P",
+    "field": "P/12",
+    "var": "P",
+    "step": "12",
+    "path": "Pf/Pf12.f32",
+    "dtype": "<f4",
+    "shape": [
+      100,
+      500,
+      500
+    ],
+    "file_shape": [
+      100,
+      500,
+      500
+    ],
+    "component": null,
+    "transpose": null,
+    "bytes": 100000000,
+    "sha256": "13a90cbee3dae2dd8207791d21c62f20188644987734e6cb2fe52acbfcc586be",
+    "source_url": "https://huggingface.co/datasets/sdrbench/hurricane-isabel/resolve/212031b7dc82258bc10890ee35fa66b29ab01071/Pf/Pf12.f32"
+  },
+  {
+    "variant": "P",
+    "field": "P/36",
+    "var": "P",
+    "step": "36",
+    "path": "Pf/Pf36.f32",
+    "dtype": "<f4",
+    "shape": [
+      100,
+      500,
+      500
+    ],
+    "file_shape": [
+      100,
+      500,
+      500
+    ],
+    "component": null,
+    "transpose": null,
+    "bytes": 100000000,
+    "sha256": "4190d6475461ec0aa43016db1d81a08ead3ec0c17a9d6d41d3c7deac6bc0ad4d",
+    "source_url": "https://huggingface.co/datasets/sdrbench/hurricane-isabel/resolve/212031b7dc82258bc10890ee35fa66b29ab01071/Pf/Pf36.f32"
+  },
+  {
+    "variant": "TC",
+    "field": "TC/24",
+    "var": "TC",
+    "step": "24",
+    "path": "TCf/TCf24.f32",
+    "dtype": "<f4",
+    "shape": [
+      100,
+      500,
+      500
+    ],
+    "file_shape": [
+      100,
+      500,
+      500
+    ],
+    "component": null,
+    "transpose": null,
+    "bytes": 100000000,
+    "sha256": "7e0b3fa96c6c42eb097526b1f6e70d74f9c996a60fb66deb505cfd43a86bfd86",
+    "source_url": "https://huggingface.co/datasets/sdrbench/hurricane-isabel/resolve/212031b7dc82258bc10890ee35fa66b29ab01071/TCf/TCf24.f32"
+  },
+  {
+    "field": "baryon_density",
+    "source_url": "https://huggingface.co/datasets/sdrbench/nyx/resolve/main/512x512x512/baryon_density.f32",
+    "dtype": "<f4",
+    "shape_zyx": [
+      512,
+      512,
+      512
+    ],
+    "bytes": 536870912,
+    "sha256": "352856560d319c207622662484d358bce2198282de4a50c7d5963b97a4f2986d",
+    "sample": {
+      "z": [
+        192,
+        288
+      ],
+      "y": [
+        0,
+        512
+      ],
+      "x": [
+        0,
+        512
+      ],
+      "sha256": "f57411348c698fa92d2bc58676d14d8db1330d6caf0b05ac4a7295199291035b"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+PASS timing and correctness audit for 90 rows
+direct_recon real 8 cases encode speedup 1.2265513934812364 roundtrip speedup 1.1641773946002325 paired wins 20/24 fast_fit bitwise matches 24/24
+Isabel_P12 0.001 encode 1.2037× roundtrip 1.1560× parity 3/3
+Isabel_P12 0.0001 encode 1.3138× roundtrip 1.2286× parity 3/3
+Isabel_TC24 0.001 encode 1.3557× roundtrip 1.2590× parity 3/3
+Isabel_TC24 0.0001 encode 1.4033× roundtrip 1.2724× parity 3/3
+Isabel_P36 0.001 encode 1.2580× roundtrip 1.1899× parity 3/3
+Isabel_P36 0.0001 encode 1.3392× roundtrip 1.2390× parity 3/3
+Nyx_density 0.001 encode 0.9727× roundtrip 0.9729× parity 3/3
+Nyx_density 0.0001 encode 1.0390× roundtrip 1.0339× parity 3/3
+direct_stats real 8 cases encode speedup 1.2127774412079526 roundtrip speedup 1.1547819269997566 paired wins 22/24 fast_fit bitwise matches 6/24
+Isabel_P12 0.001 encode 1.2502× roundtrip 1.1898× parity 0/3
+Isabel_P12 0.0001 encode 1.1424× roundtrip 1.0969× parity 0/3
+Isabel_TC24 0.001 encode 1.3298× roundtrip 1.2508× parity 0/3
+Isabel_TC24 0.0001 encode 1.3922× roundtrip 1.2686× parity 0/3
+Isabel_P36 0.001 encode 1.2654× roundtrip 1.1979× parity 0/3
+Isabel_P36 0.0001 encode 1.3577× roundtrip 1.2519× parity 0/3
+Nyx_density 0.001 encode 0.9737× roundtrip 0.9709× parity 3/3
+Nyx_density 0.0001 encode 1.0580× roundtrip 1.0488× parity 3/3

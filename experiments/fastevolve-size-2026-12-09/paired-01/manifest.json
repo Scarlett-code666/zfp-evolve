@@ -1,0 +1,164 @@
+[
+  {
+    "id": "miranda/density/holdout",
+    "split": "holdout",
+    "file": "density.d64",
+    "dtype": "<f8",
+    "shape": [
+      256,
+      384,
+      384
+    ],
+    "roi": [
+      [
+        0,
+        24
+      ],
+      [
+        256,
+        336
+      ],
+      [
+        256,
+        352
+      ]
+    ],
+    "url": "https://huggingface.co/datasets/sdrbench/miranda/resolve/main/256x384x384/density.d64",
+    "sha256": "efa4b4120f8dd63734b026538e1cc6ea4fadc7fc2d7b8d14ae1ba81629eb6237"
+  },
+  {
+    "id": "miranda/density/fresh_x0",
+    "split": "fresh",
+    "file": "density.d64",
+    "dtype": "<f8",
+    "shape": [
+      256,
+      384,
+      384
+    ],
+    "roi": [
+      [
+        0,
+        24
+      ],
+      [
+        256,
+        336
+      ],
+      [
+        0,
+        96
+      ]
+    ],
+    "url": "https://huggingface.co/datasets/sdrbench/miranda/resolve/main/256x384x384/density.d64",
+    "sha256": "efa4b4120f8dd63734b026538e1cc6ea4fadc7fc2d7b8d14ae1ba81629eb6237"
+  },
+  {
+    "id": "scale-letkf/T/holdout",
+    "split": "holdout",
+    "file": "T-98x1200x1200.f32",
+    "dtype": "<f4",
+    "shape": [
+      98,
+      1200,
+      1200
+    ],
+    "roi": [
+      [
+        32,
+        64
+      ],
+      [
+        432,
+        512
+      ],
+      [
+        800,
+        896
+      ]
+    ],
+    "url": "https://huggingface.co/datasets/sdrbench/scale-letkf/resolve/main/98x1200x1200/T-98x1200x1200.f32",
+    "sha256": "3c1d60a034dea48dcf279c8509434f2ec54a126c167a718767c98c0abb2290b0"
+  },
+  {
+    "id": "scale-letkf/T/fresh_x0",
+    "split": "fresh",
+    "file": "T-98x1200x1200.f32",
+    "dtype": "<f4",
+    "shape": [
+      98,
+      1200,
+      1200
+    ],
+    "roi": [
+      [
+        32,
+        64
+      ],
+      [
+        432,
+        512
+      ],
+      [
+        0,
+        96
+      ]
+    ],
+    "url": "https://huggingface.co/datasets/sdrbench/scale-letkf/resolve/main/98x1200x1200/T-98x1200x1200.f32",
+    "sha256": "3c1d60a034dea48dcf279c8509434f2ec54a126c167a718767c98c0abb2290b0"
+  },
+  {
+    "id": "hurricane-isabel/P/holdout",
+    "split": "holdout",
+    "file": "Pf48.bin.f32",
+    "dtype": "<f4",
+    "shape": [
+      100,
+      500,
+      500
+    ],
+    "roi": [
+      [
+        33,
+        81
+      ],
+      [
+        333,
+        413
+      ],
+      [
+        333,
+        429
+      ]
+    ],
+    "url": "https://huggingface.co/datasets/sdrbench/hurricane-isabel/resolve/main/100x500x500/Pf48.bin.f32",
+    "sha256": "aeab396bf9c565544880ddeb665a4d98f9aeb65619a869adfea3936b46c2aff3"
+  },
+  {
+    "id": "hurricane-isabel/P/fresh_x0",
+    "split": "fresh",
+    "file": "Pf48.bin.f32",
+    "dtype": "<f4",
+    "shape": [
+      100,
+      500,
+      500
+    ],
+    "roi": [
+      [
+        33,
+        81
+      ],
+      [
+        333,
+        413
+      ],
+      [
+        0,
+        96
+      ]
+    ],
+    "url": "https://huggingface.co/datasets/sdrbench/hurricane-isabel/resolve/main/100x500x500/Pf48.bin.f32",
+    "sha256": "aeab396bf9c565544880ddeb665a4d98f9aeb65619a869adfea3936b46c2aff3"
+  }
+]

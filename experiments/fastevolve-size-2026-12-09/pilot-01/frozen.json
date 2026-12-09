@@ -1,0 +1,12 @@
+{
+  "tile": [
+    4,
+    24,
+    24
+  ],
+  "layouts": "all",
+  "center": true,
+  "max_level": 4,
+  "quant": false,
+  "affine": true
+}

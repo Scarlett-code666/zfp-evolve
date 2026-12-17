@@ -1,0 +1,5 @@
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+gcc (Debian 14.2.0-19) 14.2.0
+  -march=                     		sapphirerapids
+  -mtune=                     		sapphirerapids
+Linux 6.18.64 x86_64

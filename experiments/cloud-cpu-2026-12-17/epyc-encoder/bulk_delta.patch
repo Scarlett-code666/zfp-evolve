@@ -1,0 +1,38 @@
+--- a/src/template/encode.c
++++ b/src/template/encode.c
+@@ -115,6 +115,35 @@
+     bits -= m;
+     x = stream_write_bits(&s, x, m);
+     /* step 3: unary run-length encode remainder of bit plane */
++#if defined(ZFP_BULK_RUNS) && defined(ZFP_PLANE64)
++    if (size == 64) {
++      while (bits && n < size) {
++        uint run, room, wanted, take;
++        bits--;
++        if (!stream_write_bit(&s, !!x))
++          break;
++        /* The final coefficient in a positive group can be implicit. */
++        room = size - n - 1;
++        run = (uint)__builtin_ctzll((unsigned long long)x);
++        wanted = run < room ? run + 1 : room;
++        take = MIN(wanted, bits);
++        if (take) {
++          uint64 word = run < take ? (uint64)1 << run : 0;
++          stream_write_bits(&s, word, take);
++          x >>= take;
++          n += take;
++          bits -= take;
++        }
++        if (take < wanted)
++          break;
++        if (run >= room) {
++          n++;
++          break;
++        }
++      }
++    }
++    else
++#endif
+     for (; bits && n < size; x >>= 1, n++) {
+       bits--;
+       if (stream_write_bit(&s, !!x)) {

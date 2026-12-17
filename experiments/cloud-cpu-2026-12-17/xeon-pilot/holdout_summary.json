@@ -1,0 +1,70 @@
+{
+  "winner": 1,
+  "candidates": {
+    "1": {
+      "results": [
+        {
+          "mode": "accuracy",
+          "setting": 2.042071893811226e-05,
+          "effective_accuracy": 1.52587890625e-05,
+          "size": 10979568,
+          "max_error": 4.081055521965027e-06,
+          "base_mbs": 266.98114446868607,
+          "candidate_mbs": 555.5669631971999,
+          "paired_geo": 2.0546584244024415,
+          "by_order": {
+            "AB": 2.035864521490465,
+            "BA": 2.073625821563635
+          },
+          "dataset": "qvapor_full_holdout"
+        },
+        {
+          "mode": "rate",
+          "setting": 8,
+          "effective_accuracy": null,
+          "size": 25000000,
+          "max_error": 0.00043010711669921875,
+          "base_mbs": 178.52501541476477,
+          "candidate_mbs": 389.0562189426633,
+          "paired_geo": 2.1811031308953317,
+          "by_order": {
+            "AB": 2.1778961893262623,
+            "BA": 2.1843147946702977
+          },
+          "dataset": "qvapor_full_holdout"
+        },
+        {
+          "mode": "precision",
+          "setting": 16,
+          "effective_accuracy": null,
+          "size": 16562480,
+          "max_error": 3.1542032957077026e-05,
+          "base_mbs": 209.7176496099524,
+          "candidate_mbs": 436.55777694075584,
+          "paired_geo": 2.0585577199281273,
+          "by_order": {
+            "AB": 2.040940560608019,
+            "BA": 2.0763269484992963
+          },
+          "dataset": "qvapor_full_holdout"
+        },
+        {
+          "mode": "reversible",
+          "setting": null,
+          "effective_accuracy": null,
+          "size": 62813008,
+          "max_error": 0.0,
+          "base_mbs": 158.28459613438372,
+          "candidate_mbs": 452.5334793827817,
+          "paired_geo": 2.7785322473587626,
+          "by_order": {
+            "AB": 2.6648001422507233,
+            "BA": 2.8971183719211018
+          },
+          "dataset": "qvapor_full_holdout"
+        }
+      ],
+      "score": 2.2500832211241297
+    }
+  }
+}

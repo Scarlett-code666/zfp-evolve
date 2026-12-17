@@ -1,0 +1,41 @@
+make: Entering directory '<benchmark-root>/zfp_native_check/build/baseline-src/src'
+rm -f ../lib/libzfp.a ../lib/libzfp.so bitstream.o decode1i.o decode1l.o decode1f.o decode1d.o encode1i.o encode1l.o encode1f.o encode1d.o decode2i.o decode2l.o decode2f.o decode2d.o encode2i.o encode2l.o encode2f.o encode2d.o decode3i.o decode3l.o decode3f.o decode3d.o encode3i.o encode3l.o encode3f.o encode3d.o decode4i.o decode4l.o decode4f.o decode4d.o encode4i.o encode4l.o encode4f.o encode4d.o zfp.o
+make: Leaving directory '<benchmark-root>/zfp_native_check/build/baseline-src/src'
+make: Entering directory '<benchmark-root>/zfp_native_check/build/baseline-src/src'
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c bitstream.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode1i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode1l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode1f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode1d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode1i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode1l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode1f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode1d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode2i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode2l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode2f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode2d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode2i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode2l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode2f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode2d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode3i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode3l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode3f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode3d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode3i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode3l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode3f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode3d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode4i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode4l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode4f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c decode4d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode4i.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode4l.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode4f.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c encode4d.c
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -I../include -c zfp.c
+mkdir -p ../lib
+gcc -std=c99 -O3 -march=native -ffp-contract=off -fPIC -pedantic -Wall -Wextra  -shared bitstream.o decode1i.o decode1l.o decode1f.o decode1d.o encode1i.o encode1l.o encode1f.o encode1d.o decode2i.o decode2l.o decode2f.o decode2d.o encode2i.o encode2l.o encode2f.o encode2d.o decode3i.o decode3l.o decode3f.o decode3d.o encode3i.o encode3l.o encode3f.o encode3d.o decode4i.o decode4l.o decode4f.o decode4d.o encode4i.o encode4l.o encode4f.o encode4d.o zfp.o -o ../lib/libzfp.so
+make: Leaving directory '<benchmark-root>/zfp_native_check/build/baseline-src/src'

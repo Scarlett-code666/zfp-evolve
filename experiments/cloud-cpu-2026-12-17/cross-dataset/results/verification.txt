@@ -1,0 +1,18 @@
+sperr miranda stock PASS
+sperr miranda geometry PASS
+sperr miranda combined PASS
+sperr nyx stock PASS
+sperr nyx geometry PASS
+sperr nyx combined PASS
+sperr cesm stock FAIL (not counted as an eligible result)
+sperr cesm geometry FAIL (not counted as an eligible result)
+sperr cesm combined PASS
+falcon miranda falcon-base PASS
+falcon miranda falcon-evolve PASS
+falcon nyx falcon-base PASS
+falcon nyx falcon-evolve PASS
+falcon cesm falcon-base PASS
+falcon cesm falcon-evolve PASS
+sperr cesm guard stock PASS
+sperr cesm guard geometry PASS
+sperr cesm guard combined PASS

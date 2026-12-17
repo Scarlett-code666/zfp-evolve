@@ -1,0 +1,24 @@
+{
+  "compiler": "14.2.0",
+  "kernel": "Linux 6.18.64 x86_64 GNU/Linux",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "affinity": "CPU 0 for bench",
+  "numpy": "2.3.5",
+  "commits": {
+    "zfp-evolve": "b40695de931c2699c4c9352b1cb7926ca19c8673",
+    "zfp-prev": "5eb60f53b66b36fb23685acb3e2fe4400fd662d2",
+    "sperr-combined": "783b9ba60972f490905f2d05aaa37d33737f4a29",
+    "falcon-base": "c107f20463a157a2cc6024058108f6f592e58ea5",
+    "falcon-evolve": "12ff00f656a539e7907de2827796f80237055ef3",
+    "zfp-src": "f40868a6a1c190c802e7d8b5987064f044bf7812",
+    "sperr_cloud_dev": "9a16ab0ea3af8f4d534634a51d51d65acb9fcb37"
+  },
+  "binary_sha256": {
+    "build/zfp/meter": "61847a08d62fbcaaa13999840448846bba9d96fad5a88384b78e37af26360c7b",
+    "build/falcon-base/evaluate": "47bfa00dab759809e6b832453e31bd8adaaf8bbbab207fcbf69a2002c9a140d9",
+    "build/falcon-evolve/evaluate": "d4a6924d9da8ddf3687763c2d0288d7e7a84109b9a59cb358a2a79885f7de404",
+    "build/sperr-stock/libSPERR.so": "7b0bb31edd56917a0cf7d16c14bf840172a77d2ed7a8d131be049c1b3b46617b",
+    "build/sperr-combined/libSPERR.so": "3e62a64e9d8cd4efa442ff397ca54f28ccbc7e629f18419bc95fdc0f1de9c7d2",
+    "../zfp_avx512/build/libstock.so": "24a4d57c3135af7508552fc93d3073e83378b56b2bd5a702a972f7d336aee4d9"
+  }
+}

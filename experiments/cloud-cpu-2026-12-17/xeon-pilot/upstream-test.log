@@ -1,0 +1,206 @@
+zfp version 1.0.1 (December 15, 2023)
+library version 4112
+CODEC version 5
+data model LP64
+
+testing 1D array of floats
+  compress:   rate= 2                                                    OK
+  decompress: rate= 2 1.626e+01 <= 1.627e+01                             OK
+  compress:   rate= 8                                                    OK
+  decompress: rate= 8 8.276e-02 <= 8.277e-02                             OK
+  compress:   rate=32                                                    OK
+  decompress: rate=32 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 4 ratio=  7.474                                 OK
+  decompress: precision= 4                                               OK
+  compress:   precision= 8 ratio=  4.995                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  2.589                                 OK
+  decompress: precision=16                                               OK
+  compress:   tolerance=9.766e-04 ratio=  2.589                          OK
+  decompress: tolerance=9.766e-04 3.662e-04 <= 9.766e-04                 OK
+  compress:   tolerance=2.384e-07 ratio=  1.372                          OK
+  decompress: tolerance=2.384e-07 0.000e+00 <= 2.384e-07                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.194                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  2.253                                   OK
+  decompress: reversible                                                 OK
+  construct:  4.578e-05 <= 4.578e-05                                     OK
+  update:     2.155e-02 ~ 2.155e-02                                      OK
+
+testing 1D array of doubles
+  compress:   rate= 3                                                    OK
+  decompress: rate= 3 1.626e+01 <= 1.627e+01                             OK
+  compress:   rate= 4                                                    OK
+  decompress: rate= 4 1.600e+01 <= 1.601e+01                             OK
+  compress:   rate=16                                                    OK
+  decompress: rate=16 1.831e-04 <= 1.832e-04                             OK
+  compress:   rate=64                                                    OK
+  decompress: rate=64 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 8 ratio=  8.943                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  4.882                                 OK
+  decompress: precision=16                                               OK
+  compress:   precision=32 ratio=  2.323                                 OK
+  decompress: precision=32                                               OK
+  compress:   tolerance=9.766e-04 ratio=  4.882                          OK
+  decompress: tolerance=9.766e-04 3.662e-04 <= 9.766e-04                 OK
+  compress:   tolerance=4.441e-16 ratio=  1.266                          OK
+  decompress: tolerance=4.441e-16 0.000e+00 <= 4.441e-16                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.127                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  4.210                                   OK
+  decompress: reversible                                                 OK
+  construct:  1.831e-04 <= 1.832e-04                                     OK
+  update:     2.155e-02 ~ 2.155e-02                                      OK
+
+testing 2D array of floats
+  compress:   rate= 2                                                    OK
+  decompress: rate= 2 1.500e+00 <= 1.500e+00                             OK
+  compress:   rate= 8                                                    OK
+  decompress: rate= 8 3.662e-03 <= 3.663e-03                             OK
+  compress:   rate=32                                                    OK
+  decompress: rate=32 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 4 ratio= 27.676                                 OK
+  decompress: precision= 4                                               OK
+  compress:   precision= 8 ratio= 12.337                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  3.737                                 OK
+  decompress: precision=16                                               OK
+  compress:   tolerance=9.766e-04 ratio=  3.319                          OK
+  decompress: tolerance=9.766e-04 3.395e-04 <= 9.766e-04                 OK
+  compress:   tolerance=2.384e-07 ratio=  1.481                          OK
+  decompress: tolerance=2.384e-07 0.000e+00 <= 2.384e-07                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.309                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  3.210                                   OK
+  decompress: reversible                                                 OK
+  construct:  7.629e-06 <= 7.630e-06                                     OK
+  update:     3.755e-01 ~ 3.755e-01                                      OK
+
+testing 2D array of doubles
+  compress:   rate= 1                                                    OK
+  decompress: rate= 1 2.376e+01 <= 2.376e+01                             OK
+  compress:   rate= 4                                                    OK
+  decompress: rate= 4 1.797e-01 <= 1.797e-01                             OK
+  compress:   rate=16                                                    OK
+  decompress: rate=16 8.583e-06 <= 8.584e-06                             OK
+  compress:   rate=64                                                    OK
+  decompress: rate=64 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 8 ratio= 23.011                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  7.314                                 OK
+  decompress: precision=16                                               OK
+  compress:   precision=32 ratio=  2.597                                 OK
+  decompress: precision=32                                               OK
+  compress:   tolerance=9.766e-04 ratio=  6.512                          OK
+  decompress: tolerance=9.766e-04 3.395e-04 <= 9.766e-04                 OK
+  compress:   tolerance=4.441e-16 ratio=  1.260                          OK
+  decompress: tolerance=4.441e-16 0.000e+00 <= 4.441e-16                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.131                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  6.263                                   OK
+  decompress: reversible                                                 OK
+  construct:  8.583e-06 <= 8.584e-06                                     OK
+  update:     3.756e-01 ~ 3.755e-01                                      OK
+
+testing 3D array of floats
+  compress:   rate= 2                                                    OK
+  decompress: rate= 2 1.500e+00 <= 1.500e+00                             OK
+  compress:   rate= 8                                                    OK
+  decompress: rate= 8 9.583e-03 <= 9.583e-03                             OK
+  compress:   rate=32                                                    OK
+  decompress: rate=32 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 4 ratio=107.789                                 OK
+  decompress: precision= 4                                               OK
+  compress:   precision= 8 ratio= 15.754                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  3.562                                 OK
+  decompress: precision=16                                               OK
+  compress:   tolerance=9.766e-04 ratio=  2.684                          OK
+  decompress: tolerance=9.766e-04 2.203e-04 <= 9.766e-04                 OK
+  compress:   tolerance=2.384e-07 ratio=  1.394                          OK
+  decompress: tolerance=2.384e-07 0.000e+00 <= 2.384e-07                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.282                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  2.688                                   OK
+  decompress: reversible                                                 OK
+  construct:  3.147e-05 <= 3.148e-05                                     OK
+  update:     1.846e+00 ~ 1.846e+00                                      OK
+
+testing 3D array of doubles
+  compress:   rate= 1                                                    OK
+  decompress: rate= 1 5.210e+00 <= 5.210e+00                             OK
+  compress:   rate= 4                                                    OK
+  decompress: rate= 4 2.002e-01 <= 2.002e-01                             OK
+  compress:   rate=16                                                    OK
+  decompress: rate=16 3.338e-05 <= 3.338e-05                             OK
+  compress:   rate=64                                                    OK
+  decompress: rate=64 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 8 ratio= 30.797                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  7.087                                 OK
+  decompress: precision=16                                               OK
+  compress:   precision=32 ratio=  2.558                                 OK
+  decompress: precision=32                                               OK
+  compress:   tolerance=9.766e-04 ratio=  5.347                          OK
+  decompress: tolerance=9.766e-04 2.201e-04 <= 9.766e-04                 OK
+  compress:   tolerance=4.441e-16 ratio=  1.208                          OK
+  decompress: tolerance=4.441e-16 0.000e+00 <= 4.441e-16                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.122                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  5.347                                   OK
+  decompress: reversible                                                 OK
+  construct:  3.338e-05 <= 3.338e-05                                     OK
+  update:     1.846e+00 ~ 1.846e+00                                      OK
+
+testing 4D array of floats
+  compress:   rate= 2                                                    OK
+  decompress: rate= 2 1.372e+01 <= 1.373e+01                             OK
+  compress:   rate= 8                                                    OK
+  decompress: rate= 8 6.632e-01 <= 6.633e-01                             OK
+  compress:   rate=32                                                    OK
+  decompress: rate=32 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 4 ratio=256.000                                 OK
+  decompress: precision= 4                                               OK
+  compress:   precision= 8 ratio=  9.309                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  2.798                                 OK
+  decompress: precision=16                                               OK
+  compress:   tolerance=9.766e-04 ratio=  1.736                          OK
+  decompress: tolerance=9.766e-04 1.359e-04 <= 9.766e-04                 OK
+  compress:   tolerance=2.384e-07 ratio=  1.166                          OK
+  decompress: tolerance=2.384e-07 0.000e+00 <= 2.384e-07                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.166                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  2.387                                   OK
+  decompress: reversible                                                 OK
+  construct:  3.598e-03 <= 3.598e-03                                     OK
+  update:     4.842e+01 ~ 4.843e+01                                      OK
+
+testing 4D array of doubles
+  compress:   rate= 1                                                    OK
+  decompress: rate= 1 1.016e+01 <= 1.016e+01                             OK
+  compress:   rate= 4                                                    OK
+  decompress: rate= 4 8.984e+00 <= 8.985e+00                             OK
+  compress:   rate=16                                                    OK
+  decompress: rate=16 3.312e-03 <= 3.312e-03                             OK
+  compress:   rate=64                                                    OK
+  decompress: rate=64 0.000e+00 <= 0.000e+00                             OK
+  compress:   precision= 8 ratio= 18.534                                 OK
+  decompress: precision= 8                                               OK
+  compress:   precision=16 ratio=  5.588                                 OK
+  decompress: precision=16                                               OK
+  compress:   precision=32 ratio=  2.331                                 OK
+  decompress: precision=32                                               OK
+  compress:   tolerance=9.766e-04 ratio=  3.468                          OK
+  decompress: tolerance=9.766e-04 1.360e-04 <= 9.766e-04                 OK
+  compress:   tolerance=4.441e-16 ratio=  1.076                          OK
+  decompress: tolerance=4.441e-16 0.000e+00 <= 4.441e-16                 OK
+  compress:   tolerance=0.000e+00 ratio=  1.076                          OK
+  decompress: tolerance=0.000e+00 0.000e+00 <= 0.000e+00                 OK
+  compress:   reversible ratio=  4.768                                   OK
+  decompress: reversible                                                 OK
+  construct:  3.312e-03 <= 3.312e-03                                     OK
+  update:     4.843e+01 ~ 4.844e+01                                      OK
+
+all tests passed

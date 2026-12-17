@@ -1,0 +1,255 @@
+{
+  "winner": 1,
+  "candidates": {
+    "1": {
+      "results": [
+        {
+          "mode": "accuracy",
+          "setting": 5.187439086914063,
+          "effective_accuracy": 4.0,
+          "size": 1142120,
+          "max_error": 1.132080078125,
+          "base_mbs": 226.59531418553965,
+          "candidate_mbs": 481.8964333974892,
+          "paired_geo": 2.0760978910567207,
+          "by_order": {
+            "AB": 2.046871551620552,
+            "BA": 2.1057415399797317
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "rate",
+          "setting": 8,
+          "effective_accuracy": null,
+          "size": 1717248,
+          "max_error": 5.8138427734375,
+          "base_mbs": 180.69117730829728,
+          "candidate_mbs": 395.3811325446423,
+          "paired_geo": 2.178478985476346,
+          "by_order": {
+            "AB": 2.207139578669684,
+            "BA": 2.1501905615876287
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "precision",
+          "setting": 16,
+          "effective_accuracy": null,
+          "size": 1321536,
+          "max_error": 3.656982421875,
+          "base_mbs": 215.1102523532115,
+          "candidate_mbs": 473.7670420804115,
+          "paired_geo": 2.155923364643113,
+          "by_order": {
+            "AB": 2.1499130635054193,
+            "BA": 2.1619504681903456
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "reversible",
+          "setting": null,
+          "effective_accuracy": null,
+          "size": 4669728,
+          "max_error": 0.0,
+          "base_mbs": 156.47365690364674,
+          "candidate_mbs": 477.4904424466072,
+          "paired_geo": 2.913352302860637,
+          "by_order": {
+            "AB": 2.717795007072769,
+            "BA": 3.1229808055777775
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "accuracy",
+          "setting": 0.005183467149734497,
+          "effective_accuracy": 0.00390625,
+          "size": 178976,
+          "max_error": 0.0009500980377197266,
+          "base_mbs": 212.21384945901565,
+          "candidate_mbs": 480.1442664935782,
+          "paired_geo": 2.196123303254199,
+          "by_order": {
+            "AB": 2.156613316863253,
+            "BA": 2.2363571278095518
+          },
+          "dataset": "odd_synthetic"
+        },
+        {
+          "mode": "rate",
+          "setting": 8,
+          "effective_accuracy": null,
+          "size": 156672,
+          "max_error": 0.00363999605178833,
+          "base_mbs": 212.06598291960427,
+          "candidate_mbs": 478.15090692653627,
+          "paired_geo": 2.3028612429831017,
+          "by_order": {
+            "AB": 2.1569060853935857,
+            "BA": 2.458693004923285
+          },
+          "dataset": "odd_synthetic"
+        },
+        {
+          "mode": "precision",
+          "setting": 16,
+          "effective_accuracy": null,
+          "size": 166944,
+          "max_error": 0.0038437843322753906,
+          "base_mbs": 212.44045323946816,
+          "candidate_mbs": 451.5833197190646,
+          "paired_geo": 2.241220286318411,
+          "by_order": {
+            "AB": 2.3277109720983264,
+            "BA": 2.1579433323189217
+          },
+          "dataset": "odd_synthetic"
+        },
+        {
+          "mode": "reversible",
+          "setting": null,
+          "effective_accuracy": null,
+          "size": 520216,
+          "max_error": 0.0,
+          "base_mbs": 160.17665398253897,
+          "candidate_mbs": 499.99584924274893,
+          "paired_geo": 3.096446889409821,
+          "by_order": {
+            "AB": 3.006106435256716,
+            "BA": 3.1895022832473208
+          },
+          "dataset": "odd_synthetic"
+        }
+      ],
+      "score": 2.3704867098087443
+    },
+    "2": {
+      "results": [
+        {
+          "mode": "accuracy",
+          "setting": 5.187439086914063,
+          "effective_accuracy": 4.0,
+          "size": 1142120,
+          "max_error": 1.132080078125,
+          "base_mbs": 227.11920167954003,
+          "candidate_mbs": 450.8211267797906,
+          "paired_geo": 2.095354127588746,
+          "by_order": {
+            "AB": 2.0157926147835394,
+            "BA": 2.1780558614035095
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "rate",
+          "setting": 8,
+          "effective_accuracy": null,
+          "size": 1717248,
+          "max_error": 5.8138427734375,
+          "base_mbs": 195.7237878520922,
+          "candidate_mbs": 416.8123069058914,
+          "paired_geo": 2.1198510287598027,
+          "by_order": {
+            "AB": 2.1550869610836223,
+            "BA": 2.0851912081888493
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "precision",
+          "setting": 16,
+          "effective_accuracy": null,
+          "size": 1321536,
+          "max_error": 3.656982421875,
+          "base_mbs": 217.8637371587827,
+          "candidate_mbs": 449.17765376170377,
+          "paired_geo": 2.0302235516894047,
+          "by_order": {
+            "AB": 1.9874172325497614,
+            "BA": 2.0739518619078585
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "reversible",
+          "setting": null,
+          "effective_accuracy": null,
+          "size": 4669728,
+          "max_error": 0.0,
+          "base_mbs": 167.44134073745553,
+          "candidate_mbs": 477.0307582068623,
+          "paired_geo": 2.917487840333305,
+          "by_order": {
+            "AB": 3.0545096881306955,
+            "BA": 2.7866126375594247
+          },
+          "dataset": "pressure_dev"
+        },
+        {
+          "mode": "accuracy",
+          "setting": 0.005183467149734497,
+          "effective_accuracy": 0.00390625,
+          "size": 178976,
+          "max_error": 0.0009500980377197266,
+          "base_mbs": 210.24326900394414,
+          "candidate_mbs": 406.1008097813956,
+          "paired_geo": 1.9158656718085212,
+          "by_order": {
+            "AB": 1.9306077424749655,
+            "BA": 1.9012361712114665
+          },
+          "dataset": "odd_synthetic"
+        },
+        {
+          "mode": "rate",
+          "setting": 8,
+          "effective_accuracy": null,
+          "size": 156672,
+          "max_error": 0.00363999605178833,
+          "base_mbs": 214.83312773537432,
+          "candidate_mbs": 477.0583762439636,
+          "paired_geo": 2.1574857387769275,
+          "by_order": {
+            "AB": 2.079238302706117,
+            "BA": 2.238677840326287
+          },
+          "dataset": "odd_synthetic"
+        },
+        {
+          "mode": "precision",
+          "setting": 16,
+          "effective_accuracy": null,
+          "size": 166944,
+          "max_error": 0.0038437843322753906,
+          "base_mbs": 199.94496254395352,
+          "candidate_mbs": 449.7784241090291,
+          "paired_geo": 2.0852495035487633,
+          "by_order": {
+            "AB": 1.9506337614821876,
+            "BA": 2.2291552509305173
+          },
+          "dataset": "odd_synthetic"
+        },
+        {
+          "mode": "reversible",
+          "setting": null,
+          "effective_accuracy": null,
+          "size": 520216,
+          "max_error": 0.0,
+          "base_mbs": 149.44221004599126,
+          "candidate_mbs": 461.42394827226093,
+          "paired_geo": 3.0719554856696236,
+          "by_order": {
+            "AB": 3.096595666645334,
+            "BA": 3.0475113711436137
+          },
+          "dataset": "odd_synthetic"
+        }
+      ],
+      "score": 2.2666016629740757
+    }
+  }
+}

@@ -1,0 +1,79 @@
+BEGIN zfp TCf48 2026-12-17T05:48:28Z
+zfp complete TCf48_0.001
+zfp complete TCf48_0.0001
+END zfp TCf48 (0) 2026-12-17T05:48:44Z
+BEGIN zfp miranda nyx cesm 2026-12-17T05:48:44Z
+zfp complete miranda_0.001
+zfp complete nyx_0.001
+zfp complete cesm_0.001
+END zfp miranda nyx cesm (0) 2026-12-17T05:50:21Z
+BEGIN sperr miranda 2026-12-17T05:50:21Z
+sperr miranda 0 stock 925423 0
+sperr miranda 0 geometry 781615 0
+sperr miranda 0 combined 679490 0
+sperr miranda 1 geometry 781615 0
+sperr miranda 1 combined 679490 0
+sperr miranda 1 stock 925423 0
+sperr miranda 2 combined 679490 0
+sperr miranda 2 stock 925423 0
+sperr miranda 2 geometry 781615 0
+END sperr miranda (0) 2026-12-17T05:50:42Z
+BEGIN falcon miranda 2026-12-17T05:50:42Z
+falcon miranda 0 falcon-base 635559 0
+falcon miranda 0 falcon-evolve 636472 0
+falcon miranda 1 falcon-evolve 636472 0
+falcon miranda 1 falcon-base 635559 0
+falcon miranda 2 falcon-base 635559 0
+falcon miranda 2 falcon-evolve 636472 0
+falcon miranda 3 falcon-evolve 636472 0
+falcon miranda 3 falcon-base 635559 0
+END falcon miranda (0) 2026-12-17T05:50:50Z
+BEGIN sperr nyx 2026-12-17T05:50:50Z
+sperr nyx 0 stock 6920196 0
+sperr nyx 0 geometry 6434685 0
+sperr nyx 0 combined 4986865 0
+sperr nyx 1 geometry 6434685 0
+sperr nyx 1 combined 4986865 0
+sperr nyx 1 stock 6920196 0
+sperr nyx 2 combined 4986865 0
+sperr nyx 2 stock 6920196 0
+sperr nyx 2 geometry 6434685 0
+END sperr nyx (0) 2026-12-17T05:52:26Z
+BEGIN falcon nyx 2026-12-17T05:52:26Z
+falcon nyx 0 falcon-base 4405068 0
+falcon nyx 0 falcon-evolve 4574993 0
+falcon nyx 1 falcon-evolve 4574993 0
+falcon nyx 1 falcon-base 4405068 0
+falcon nyx 2 falcon-base 4405068 0
+falcon nyx 2 falcon-evolve 4574993 0
+falcon nyx 3 falcon-evolve 4574993 0
+falcon nyx 3 falcon-base 4405068 0
+END falcon nyx (0) 2026-12-17T05:52:47Z
+BEGIN sperr cesm 2026-12-17T05:52:47Z
+sperr cesm 0 stock 24351549 1
+sperr cesm 0 geometry 22654776 6
+sperr cesm 0 combined 20856604 0
+sperr cesm 1 geometry 22654776 6
+sperr cesm 1 combined 20856604 0
+sperr cesm 1 stock 24351549 1
+sperr cesm 2 combined 20856604 0
+sperr cesm 2 stock 24351549 1
+sperr cesm 2 geometry 22654776 6
+END sperr cesm (0) 2026-12-17T05:55:31Z
+BEGIN falcon cesm 2026-12-17T05:55:31Z
+falcon cesm 0 falcon-base 19725248 0
+falcon cesm 0 falcon-evolve 20035638 0
+falcon cesm 1 falcon-evolve 20035638 0
+falcon cesm 1 falcon-base 19725248 0
+falcon cesm 2 falcon-base 19725248 0
+falcon cesm 2 falcon-evolve 20035638 0
+falcon cesm 3 falcon-evolve 20035638 0
+falcon cesm 3 falcon-base 19725248 0
+END falcon cesm (0) 2026-12-17T05:56:05Z
+run.sh: line 9: syntax error near unexpected token `)'
+run.sh: line 9: `te -u +%FT%TZ)"'
+BEGIN sperr --guard cesm 2026-12-17T05:56:10Z
+sperr cesm 0 stock 24352899 0
+sperr cesm 0 geometry 22656247 0
+sperr cesm 0 combined 20858342 0
+END sperr --guard cesm (0) 2026-12-17T05:57:03Z
